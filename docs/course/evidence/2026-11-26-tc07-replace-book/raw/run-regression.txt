@@ -1,0 +1,11 @@
+﻿=== regression: npx playwright test --project=demoqa --workers=1 --retries=0 ===
+
+Running 3 tests using 1 worker
+
+(node:21692) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (29.5s)
+  ok 2 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (21.4s)
+  ok 3 [demoqa] › test\ui\smoke\sites\demoqa\books\TC02-add-book-to-collection.spec.ts:4:7 › Books › TC02: Add a book to the user's collection @mutates-data (20.0s)
+
+  3 passed (1.4m)

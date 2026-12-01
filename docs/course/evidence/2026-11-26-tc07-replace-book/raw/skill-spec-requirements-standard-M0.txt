@@ -1,0 +1,31 @@
+[spec-requirements-standard] ASSESSMENT  (run 2, 2026-11-29, M0 read-only, TC07 only)
+─────────────────────────────────────────
+File: docs/test-cases/demoqa/book-store-crud-test-cases.md  (TC07 section, lines 185-329)
+Method: manual application of Q1-Q13 by the agent reading the TC section (the skill has no executable; no file modified).
+
+Q1  TC_METADATA_COMPLETE     pass  requirement BOOKS-14, priority Medium, suite regression, type positive, automation Automatable
+Q2  OBJECTIVE_STATED         pass  one sentence, states behaviour and value
+Q3  PRECONDITIONS_PROVISIONED pass P1 workerUser (worker), P2 createdBook (test), P3 fresh browser context (test)
+Q4  TEST_DATA_DECLARED       pass  credentials, bookA/bookB/bookBIsbn, collectionSize, deletedMessage, addedMessage, siteUrl all in the data table with class + source
+Q5  ONE_ACTION_PER_STEP      pass  11 steps, one action each
+Q6  EXACT_ORACLE             pass  exact values / data items; async steps 2, 6, 10 carry terminal + failure states
+Q7  DETERMINISTIC_ORACLE     pass  no "or"/"e.g."/"should"/"any" in oracles
+Q8  VERIFIABLE_ORACLE        pass  references exist: dataset, API discovery (BookController.getAll()), createdBook
+Q9  POSTCONDITIONS_DEFINED   pass  collection empty, scoped to the worker's own account
+Q10 INDEPENDENT_TC           pass  provisioned by fixtures, own identity per worker
+Q11 ENV_AGNOSTIC_STEPS       pass  relative paths only; siteUrl is an Environment item (Env.baseUrl / BASE_URL)
+Q12 AUTOMATION_DECISION      pass  Automatable
+Q13 STEP_REFERENCES_VALID    pass  steps 1-11 contiguous; captured values in braces
+
+TC07  100%  Ready   top gaps: none
+TBD count in TC07: 0 (grep "TBD" on the section returns no match)
+Labelled [ASSUMPTION] in Risks/notes: 2 (delete dialog + alerts unchanged since 2026-11-25; reCAPTCHA does not block "Add To Your Collection")
+M4 handoff block: present (lines 264-329), tc: TC07, requirement: BOOKS-14
+
+Gate A: NOT triggered (Ready >= 90, no TBD, handoff present).
+Recommended next mode: none for the document; stage 2 (Arrange).
+
+Notes / observations (not violations)
+- Risks note still says "Open spec follow-up (code, not done here)" for step 9 ISBN: it is the item this run closes in code; the TC text will be updated in Stage 6 (docs) once the spec asserts it.
+- The change-log entries of 2026-11-26 / 2026-11-28 about siteUrl are superseded history (last entry, line 262, is authoritative: BASE_URL).
+- Environment: CLAUDE.md does not exist in the repo (ls CLAUDE.md -> "No such file or directory"); skill `framework-reference` is not in the skill list.

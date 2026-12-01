@@ -1,0 +1,298 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Users\\carla.pena\\AppData\\Local\\Microsoft\\WinGet\\Packages\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\node-v24.20.0-win-x64\\node.exe",
+      "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "test/ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+      "--project=demoqa",
+      "--workers=1",
+      "--retries=0",
+      "--reporter=list,json"
+    ],
+    "configFile": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\playwright.config.ts",
+    "rootDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test",
+        "testIgnore": [
+          "/[\\\\/]sites[\\\\/]demoqa[\\\\/]/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test",
+        "testIgnore": [
+          "/[\\\\/]sites[\\\\/]demoqa[\\\\/]/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test",
+        "testIgnore": [
+          "/[\\\\/]sites[\\\\/]demoqa[\\\\/]/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "demoqa",
+        "name": "demoqa",
+        "testDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test",
+        "testIgnore": [],
+        "testMatch": [
+          "/[\\\\/]sites[\\\\/]demoqa[\\\\/]/"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "demoqa",
+        "testDir": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test",
+        "snapshotDir": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 90000,
+        "use": {
+          "baseURL": "https://demoqa.com",
+          "headless": true,
+          "testIdAttribute": "data-test",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "demoqa"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "ui\\regression\\sites\\demoqa\\books\\TC07-replace-book-in-collection.spec.ts",
+      "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Books",
+          "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_0-1795973461232-6ywid (id 38173bf0-9f5f-4251-b30a-9adfd73d3ef7)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 26589,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 941
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 2255
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 1186
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 918
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 117
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 1203
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 45
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 1720
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 460
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 458
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 1283
+                        }
+                      ],
+                      "startTime": "2026-11-29T17:30:56.958Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_0-1795973461232-6ywid (id 38173bf0-9f5f-4251-b30a-9adfd73d3ef7)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-716a82dc62d79750d592",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-29T17:30:56.416Z",
+    "duration": 39975.928,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

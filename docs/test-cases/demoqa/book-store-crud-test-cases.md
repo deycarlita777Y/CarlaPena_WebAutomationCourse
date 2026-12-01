@@ -209,25 +209,26 @@
 | credentials | `username` = `qa_user_` + `parallelIndex` + timestamp + random suffix; `password` = generated policy-compliant value (upper, lower, digit, special, 8+ chars); never written in the doc | Transactional | factory `buildWorkerUser(parallelIndex)` via fixture `workerUser` |
 | {bookA} | title of the seeded book = first catalog entry | Reference | `createdBook.title` (API discovery: `BookController.getAll()[0]`) |
 | {bookB} | title of the first catalog entry whose title ≠ `{bookA}` (second entry) | Reference | API discovery: `BookController.getAll()` (not read from the UI) |
+| {bookBIsbn} | ISBN of `{bookB}` (same catalog entry) | Reference | API discovery: `BookController.getAll()` entry for `{bookB}`, field `isbn` |
 | collectionSize | `1` | Reference | dataset (`singleBookCollection.size`) |
 | deletedMessage | `Book deleted.` | Reference | dataset (`bookAlerts.deleted`) |
 | addedMessage | `Book added to your collection.` | Reference | dataset (`bookAlerts.added`) |
-| siteUrl | demoqa base URL | Environment | `Env.demoqaUrl` (`DEMOQA_URL`; no default outside `local`) |
+| siteUrl | demoqa base URL | Environment | `Env.baseUrl` (env var `BASE_URL`; must resolve to the demoqa site when this TC runs) |
 
 **Steps**
 
 | # | Action | Expected result (oracle) |
 |---|---|---|
 | 1 | Open `/login` | Username input is visible |
-| 2 | Log in with `{credentials}` | URL path = `/profile` |
+| 2 | Log in with `{credentials}` | Terminal state: URL path = `/profile`. Failure state: URL path stays `/login` |
 | 3 | Open `/profile` | Username value = `{credentials.username}` |
 | 4 | Read the books table | Exactly `collectionSize` (1) row; its title = `{bookA}` |
 | 5 | Click the delete icon for `{bookA}` | Confirmation dialog is shown with an **OK** button |
-| 6 | Click **OK** | Alert text = `deletedMessage`; dialog is closed |
+| 6 | Click **OK** | Terminal state: one browser alert with text = `deletedMessage`, then the confirmation dialog is closed. Failure states: no alert within the wait timeout; alert text ≠ `deletedMessage`; dialog still shown |
 | 7 | Read the books table | `{bookA}` row count = 0; total rows = 0 |
 | 8 | Open `/books` | Catalog lists `{bookB}` |
-| 9 | Click the title `{bookB}` | URL contains `?book=` of `{bookB}`; detail **Title** = `{bookB}` |
-| 10 | Click **Add To Your Collection** | Alert text = `addedMessage` |
+| 9 | Click the title `{bookB}` | URL query `search` = `{bookBIsbn}` (path `/books`); detail **Title** = `{bookB}` |
+| 10 | Click **Add To Your Collection** | Terminal state: one browser alert with text = `addedMessage`. Failure states: no alert within the wait timeout; alert text ≠ `addedMessage` |
 | 11 | Open `/profile` | `{bookB}` row is present; `{bookA}` row count = 0; total rows = `collectionSize` (1) |
 
 **Postconditions**
@@ -236,7 +237,7 @@
 |---|---|---|
 | Worker account's collection is empty | `createdBook` teardown + `cleanBookshelf` empty it via API (idempotent; verified 0 books); the account itself is deleted by `workerUser` when the worker ends | only the worker's own account |
 
-**Risks / notes** — Parallel-safe: every worker owns its account (`workerUser`), so no other run touches this collection. Requires the catalog to hold ≥ 2 books in a stable order; `{bookB}` is derived from API discovery, not hardcoded. Spec lives in `test/ui/regression/…` (suite = regression). Spec follow-up (not done here): derive `{bookB}` from `BookController.getAll()` instead of the UI list, and align `test.step()` labels with the 11 steps above.
+**Risks / notes** — Parallel-safe: every worker owns its account (`workerUser`), so no other run touches this collection. Requires the catalog to hold ≥ 2 books in a stable order; `{bookB}` is derived from API discovery, not hardcoded. Spec lives in `test/ui/regression/…` (suite = regression). Step 9 spec follow-up closed 2026-11-29: `otherBook()` returns title and isbn and the spec asserts path `/books` and query `search` = `{bookBIsbn}`. Constraint: `BASE_URL` is one value per run, so the `demoqa` project must run with `BASE_URL=https://demoqa.com` (`.env.example` defaults it to saucedemo). Catalog links `/books?search=<isbn>` and the 8-book catalog order were observed 2026-11-28. Delete dialog (role `dialog`, name "Delete Book", button OK) and the two browser alerts sit behind login and were not observed read-only on 2026-11-28; they rest on the DOM inspection and the 15/15 repeat run of 2026-11-25 (`docs/wiki/manual/notes-trigger-TC07-TC08-TaskModule8-9.md`). [ASSUMPTION] They are unchanged; and the invisible reCAPTCHA frame loaded on `/books` does not block "Add To Your Collection" (never bypassed).
 
 **Change log**
 - Q1 — metadata table added; requirement ID unknown → `TBD`.
@@ -252,6 +253,14 @@
 - M2 Q4 — `credentials` reclassified Secret → Transactional, source `buildWorkerUser` via `workerUser` (the shared `bookStoreUsers.appUser` no longer exists); `siteUrl` added as Environment item; `{bookB}` source set to API discovery.
 - M2 Q10 — "shared account, must not run concurrently" removed; P1 added (per-worker account); postcondition scope narrowed to the worker's own account.
 - M2 Q5 — steps 1 and 7 (open + act) split; steps renumbered 1–11.
+- M2 (2026-11-26) Q6 — steps 2, 6, 10 now state the terminal state and the failure states (input for `ui-locator-wait-standard` R14, R18); no message text invented.
+- M2 (2026-11-26) Q8 — step 9 oracle `?book=` replaced by `search` = `{bookBIsbn}` (catalog links observed as `/books?search=<isbn>` on 2026-11-26); `{bookBIsbn}` added as a Reference data item (API discovery).
+- M2 (2026-11-26) drift (c) — `siteUrl` source set to `BASE_URL` (was `Env.demoqaUrl` / `DEMOQA_URL`).
+- M2 (2026-11-26) drift (b) — stale "Spec follow-up (not done here)" note replaced by the open spec follow-ups and the [ASSUMPTION]s.
+- M2 (2026-11-28) Q8 — `siteUrl` source set back to `Env.demoqaUrl` (`DEMOQA_URL`) in the data table and the M4 handoff; it supersedes the 2026-11-26 "drift (c)" entry above (`BASE_URL` points to a different site in this repo, and the spec, fixtures and the demoqa project all use `DEMOQA_URL`). Risks note: the now-moot "spec resolves the URL from DEMOQA_URL" follow-up removed; observation dates refreshed to 2026-11-28.
+- M2 (2026-11-28) user decision — `siteUrl` source set to `Env.baseUrl` (`BASE_URL`) in the data table and the M4 handoff, as the user asked; this supersedes the Q8 entry directly above. The "spec resolves the URL from DEMOQA_URL" follow-up was back in Risks for a moment.
+- M2 (2026-11-28) user decision, code aligned — `demoqa.fixtures.ts` (4 uses), the `demoqa` project in `playwright.config.ts` and `.env.example` now use `BASE_URL`; that follow-up is closed and removed from Risks. TC07 re-run green on `BASE_URL`.
+- Run 2 (2026-11-29) step 9 — spec now asserts the `search` = `{bookBIsbn}` oracle; `otherBookTitle()` was replaced by `otherBook()` (returns title and isbn). Oracle text unchanged.
 
 **Automation handoff (M4)**
 
@@ -272,7 +281,7 @@ data:
     source: factory                  # buildWorkerUser(parallelIndex) via workerUser; generated, never inline
   - name: siteUrl
     class: environment
-    source: env                      # Env.demoqaUrl
+    source: env                      # Env.baseUrl (BASE_URL); must resolve to the demoqa site
   - name: collectionSize
     class: reference
     source: '@data/sites/demoqa/books.data'   # singleBookCollection.size
@@ -282,18 +291,21 @@ data:
   - name: bookB
     class: reference
     source: discovery                # BookController.getAll(): first title != bookA
+  - name: bookBIsbn
+    class: reference
+    source: discovery                # BookController.getAll(): isbn of the bookB entry
   - name: deletedMessage
     class: reference
     source: '@data/sites/demoqa/books.data'   # bookAlerts.deleted
   - name: addedMessage
     class: reference
     source: '@data/sites/demoqa/books.data'   # bookAlerts.added
-captured: [bookA, bookB]
+captured: [bookA, bookB, bookBIsbn]
 steps:
   - action: open /login
     oracle: username input visible
   - action: log in with credentials
-    oracle: URL path = /profile
+    oracle: "terminal: URL path = /profile; failure: URL path stays /login"
   - action: open /profile
     oracle: username value = credentials.username
   - action: read books table
@@ -301,15 +313,15 @@ steps:
   - action: click delete icon for {bookA}
     oracle: confirmation dialog shown with OK button
   - action: click OK
-    oracle: alert text = deletedMessage; dialog closed
+    oracle: "terminal: one alert text = deletedMessage, then dialog closed; failure: no alert within timeout, text != deletedMessage, dialog still shown"
   - action: read books table
     oracle: "{bookA} row count = 0; total rows = 0"
   - action: open /books
     oracle: catalog lists {bookB}
   - action: click title {bookB}
-    oracle: URL contains ?book= of {bookB}; detail Title = {bookB}
+    oracle: "URL query search = {bookBIsbn} (path /books); detail Title = {bookB}"
   - action: click Add To Your Collection
-    oracle: alert text = addedMessage
+    oracle: "terminal: one alert text = addedMessage; failure: no alert within timeout, text != addedMessage"
   - action: open /profile
     oracle: "{bookB} row present; {bookA} row count = 0; total rows = 1"
 postconditions:

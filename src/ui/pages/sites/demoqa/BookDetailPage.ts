@@ -3,8 +3,8 @@ import { BasePage } from '@pages/BasePage';
 
 export class BookDetailPage extends BasePage {
   get titleValue(): Locator {
-    // locator: value is a <label> with no accessible name. The id repeats across the page (9 matches on the
-    // detail view, verified in the DOM), so it is only unique inside #title-wrapper (bookInfoBlock).
+    // locator: value is a <label> with no accessible name. The id repeats across the page (8 matches on the
+    // detail view, observed 2026-11-29), so it is only unique inside #title-wrapper (bookInfoBlock).
     return this.bookInfoBlock.locator('#userName-value');
   }
 

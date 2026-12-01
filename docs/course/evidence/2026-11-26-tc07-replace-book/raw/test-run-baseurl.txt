@@ -1,0 +1,10 @@
+$ npx playwright test TC07 --project=demoqa --repeat-each=3 --workers=3 --retries=0 --reporter=list   (after aligning code to BASE_URL; .env BASE_URL=https://demoqa.com)
+Date: 2026-11-28 · Playwright 1.64.1 · DEMOQA_URL not set in the shell · `npx tsc --noEmit` printed nothing before this run
+
+Running 3 tests using 3 workers
+
+  ok 1 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (37.8s)
+  ok 2 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (39.7s)
+  ok 3 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (41.8s)
+
+  3 passed (58.4s)

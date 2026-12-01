@@ -1,0 +1,34 @@
+[spec-requirements-standard] ASSESSMENT  (M0, read-only)
+─────────────────────────────────────────
+Run date: 2026-11-28
+File: docs/test-cases/demoqa/book-store-crud-test-cases.md
+Target: TC07 only. State assessed = working copy AFTER the M2 edit of this run.
+Weights: ERROR = 3, WARNING = 1, total = 31
+
+Rule results
+  Q1  TC_METADATA_COMPLETE         ERROR    pass
+  Q2  OBJECTIVE_STATED             WARNING  pass
+  Q3  PRECONDITIONS_PROVISIONED    ERROR    pass
+  Q4  TEST_DATA_DECLARED           ERROR    pass
+  Q5  ONE_ACTION_PER_STEP          WARNING  pass
+  Q6  EXACT_ORACLE                 ERROR    pass
+  Q7  DETERMINISTIC_ORACLE         ERROR    pass
+  Q8  VERIFIABLE_ORACLE            ERROR    pass  (siteUrl = Env.demoqaUrl / DEMOQA_URL, matches the prompt,
+                                                  src/fixtures/sites/demoqa.fixtures.ts and the demoqa project in
+                                                  playwright.config.ts; step 9 `search` = {bookBIsbn} observed
+                                                  2026-11-28; catalog with >= 2 books observed 2026-11-28)
+  Q9  POSTCONDITIONS_DEFINED       ERROR    pass
+  Q10 INDEPENDENT_TC               ERROR    pass
+  Q11 ENV_AGNOSTIC_STEPS           WARNING  pass
+  Q12 AUTOMATION_DECISION          WARNING  pass
+  Q13 STEP_REFERENCES_VALID        ERROR    pass
+
+TC07  100%  Ready   top gaps: none
+      (31/31; no TBD placeholder in the TC; two labelled [ASSUMPTION]s remain, see Risks / notes)
+Average: 100%   Ready: 1/1
+Most frequent gaps: none
+Recommended next mode: M4 (handoff block content changed: siteUrl source) then run 2
+
+Handoff (M4): block replaced because its content changed (data item `siteUrl`: source comment
+BASE_URL -> Env.demoqaUrl / DEMOQA_URL). All other handoff fields unchanged. Fixture names
+workerUser, cleanBookshelf, createdBook are used consistently in Preconditions, Postconditions and the handoff.

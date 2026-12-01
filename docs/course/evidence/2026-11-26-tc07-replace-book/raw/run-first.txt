@@ -1,0 +1,15 @@
+﻿=== npm run typecheck ===
+
+> public@1.0.0 typecheck
+> tsc --noEmit
+
+
+=== single run ===
+
+Running 1 test using 1 worker
+
+(node:23464) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (31.9s)
+
+  1 passed (42.3s)

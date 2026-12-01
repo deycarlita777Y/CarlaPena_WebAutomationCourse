@@ -220,6 +220,14 @@ Ready: <n>/10   Next: <first 🔧 item>
 
 Steps: run R13–R14 · identify the expected-value source of every assertion on data-bearing elements · replace presence-only assertions with value assertions · where live data is not owned, add a `mock<Resource>` fixture with a typed payload from `<data-dir>` (mock factory: `api-setup-teardown-standard`).
 
+```
+[spec-data-standard] VALUE ASSERTIONS — <scope>
+R13 <assertion/value> ← <source: created | mock | dataset | discovery>   pass | MANUAL-FIX
+R14 <content>                                                           pass | n/a | MANUAL-FIX
+Result: <n> pass · <n> fixed · <n> manual
+```
+Rule results in M1–M4 use the same one-line form `R<n> <NAME> pass | n/a | <SEVERITY> <issue>`; use the rule's own severity (R15 is ERROR), never an ad-hoc status such as "WARN-known" (put the residual risk in a note).
+
 ### M5 — Robustness Verification (evidence)
 **Triggers:** "verify robustness" · "stress parallel" · "run data verification" · "spec data m5"
 **Question:** does it stay green in parallel, repeatedly, and per environment?
@@ -248,10 +256,11 @@ Steps: run R13–R14 · identify the expected-value source of every assertion on
 Scope:     <scope>   Project: <project>
 Parallel:  workers=<N> repeat=<K> → <passed>/<total> passed · <flaky> flaky
 Env <a>:   <passed>/<total> passed
-Orphans:   <N> records with prefix '<prefix>'
+Orphans:   <N> records with prefix '<prefix>'  |  not queryable — <why>; cleanup proof: <evidence>
 Failures by cause: collision <n> · session <n> · missing-data <n> · order <n> · other <n>
 Verdict:   ✅ HERMETIC  |  ❌ NOT HERMETIC → run M<n> for <rule>
 ```
+The verdict word is only HERMETIC / NOT HERMETIC. `DETERMINISTIC` belongs to `ui-locator-wait-standard` M6; report it there. A rule that cites another mode's check (e.g. R3 → M5 orphan check) may be marked `pass` only if that check actually ran; otherwise cite the evidence used or mark it `not verified`.
 
 ## Rules
 

@@ -32,14 +32,22 @@ export const test = base.extend<DemoqaFixtures, DemoqaWorkerFixtures>({
   workerUser: [
     async ({ playwright }, use, workerInfo) => {
       const request = await playwright.request.newContext();
-      const account = new AccountController(new ApiClient(request, Env.demoqaUrl));
+      const account = new AccountController(new ApiClient(request, Env.baseUrl));
       const user = buildWorkerUser(workerInfo.parallelIndex);
       const id = await account.createUser(user.username, user.password);
       await use({ ...user, id });
       // Fresh token: UI logins during the tests invalidated the one from setup (R15).
       await account.authenticate(user.username, user.password);
+      // Teardown verification: same check before and after the delete, so the log shows the change.
+      const before = await account.userExists(user.username, user.password);
       await account.deleteUser(id);
+      const { exists, status } = await account.userExists(user.username, user.password);
+      console.log(
+        `[teardown] user ${user.username} (${id}) — before delete: HTTP ${before.status}, exists=${before.exists}; ` +
+          `DELETE ok; after delete: HTTP ${status}, exists=${exists}`,
+      );
       await request.dispose();
+      if (exists) throw new Error(`Teardown failed: user ${user.username} (${id}) still exists after delete`);
     },
     { scope: 'worker' },
   ],
@@ -69,12 +77,12 @@ export const test = base.extend<DemoqaFixtures, DemoqaWorkerFixtures>({
   // Read-only catalog access (no auth): source of expected titles the test did not seed itself
   // (spec-data-standard R13: API discovery, not values read from the UI).
   bookController: async ({ request }, use) => {
-    await use(new BookController(new ApiClient(request, Env.demoqaUrl)));
+    await use(new BookController(new ApiClient(request, Env.baseUrl)));
   },
 
   // Postcondition guarantee: empties the worker user's collection via API before AND after the test
   cleanBookshelf: async ({ request, workerUser }, use) => {
-    const client = new ApiClient(request, Env.demoqaUrl);
+    const client = new ApiClient(request, Env.baseUrl);
     const account = new AccountController(client);
     const books = new BookController(client);
 
@@ -128,7 +136,7 @@ async function seedCollection(
   user: DemoqaCredentials,
   count: number,
 ): Promise<{ books: Book[]; teardown: () => Promise<void> }> {
-  const client = new ApiClient(request, Env.demoqaUrl);
+  const client = new ApiClient(request, Env.baseUrl);
   const account = new AccountController(client);
   const controller = new BookController(client);
 

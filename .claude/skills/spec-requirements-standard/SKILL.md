@@ -96,8 +96,9 @@ Every TC section follows this template. Fields marked * are mandatory.
 1. Discover `docs/test-cases/**/*.md`; split into TC sections (`### TC{N}`).
 2. Apply Q1–Q13 to each TC.
 3. Score: `score = 100 × passed weight / total weight` (ERROR = 3, WARNING = 1). A rule that does not apply to the TC (e.g. Q9 on a read-only TC) counts as passed.
-4. Grade: **Ready** ≥ 90 and no ERROR failed · **Needs refinement** 60–89 · **Incomplete** < 60.
+4. Grade: **Ready** ≥ 90 and no ERROR failed · **Needs refinement** 60–89, **or** ≥ 90 with at least one ERROR failed (the score is shown as is; the grade is never Ready) · **Incomplete** < 60.
 5. Do NOT modify files.
+6. Report each failed rule in the Violation output format (below) after the summary block, so the `Issue` and `Fix` are explicit. Keep every template line (`Average`, `Most frequent gaps`, `Recommended next mode`) even for a single TC.
 
 ```
 [spec-requirements-standard] ASSESSMENT
@@ -205,7 +206,7 @@ Severity: **ERROR** blocks *Ready*; **WARNING** lowers the score.
 | Q5 | `ONE_ACTION_PER_STEP` | WARNING | A step has several actions, or an action has no expected result | Split; one action, one oracle |
 | Q6 | `EXACT_ORACLE` | ERROR | Oracle checks presence only ("visible", "non-empty", "at least one") when a value is knowable | State the exact value or the data item it equals. For an asynchronous step also state the terminal state and its failure states (input for `ui-locator-wait-standard` R14, R18) |
 | Q7 | `DETERMINISTIC_ORACLE` | ERROR | Oracle contains "or", "e.g.", "should", "some", "any", "any of", or another alternative outcome | Choose the single correct outcome; if unknown → `TBD:` |
-| Q8 | `VERIFIABLE_ORACLE` | ERROR | Oracle needs a reference that does not exist ("no unrelated results" without a known dataset) | Add the reference: dataset, mock or API discovery |
+| Q8 | `VERIFIABLE_ORACLE` | ERROR | Oracle needs a reference that does not exist ("no unrelated results" without a known dataset), or an Environment item names a config key that does not exist in `src/config/Env.ts` (a key that exists but may point to another site is a Risks note, not a Q8 failure) | Add the reference: dataset, mock or API discovery; name the exact `Env` key |
 | Q9 | `POSTCONDITIONS_DEFINED` | ERROR | TC creates, changes or deletes data and no postcondition or cleanup scope is stated | Add the final state and scoped cleanup |
 | Q10 | `INDEPENDENT_TC` | ERROR | TC relies on data or state produced by another TC, or destroys state other TCs use | Provision via precondition; isolate destructive TCs (own identity) |
 | Q11 | `ENV_AGNOSTIC_STEPS` | WARNING | Absolute URLs, hosts or environment IDs in steps | Relative paths; env values in the data table (class Environment) |

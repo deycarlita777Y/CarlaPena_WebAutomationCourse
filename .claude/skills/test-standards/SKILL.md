@@ -42,6 +42,8 @@ Issue: <one sentence>
 Fix:   <one sentence> | AUTO-APPLIED
 ```
 
+Final summary line (always): `[test-standards] ✅ All rules satisfied.` or `X violations — Y auto-applied — Z manual: <list>`.
+
 ## Rules
 
 ### 1. Path aliases on all imports (universal — no exceptions)

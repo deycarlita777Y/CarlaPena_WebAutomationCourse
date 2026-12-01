@@ -1,0 +1,19 @@
+[api-setup-teardown-standard] Add mode — scan only (run 2, 2026-11-29)
+─────────────────────────────────────────────
+Step 0: src/api/client/ApiClient.ts exists; R1 and R10 pass (ok() check present, ApiClient.ts:28-30).
+Steps 1-2: no new resource needed (AccountController, BookController, endpoints, models exist) -> nothing scaffolded.
+Step 3: R1-R6, R10 on src/api/ and R2/R4/R8/R9 on src/fixtures, R7 on the TC07 spec:
+
+R1  API_CLIENT_IS_ONLY_HTTP_ENTRY_POINT  pass  grep "request.(get|post|put|patch|delete)(" outside ApiClient: none
+R2  ENDPOINTS_CENTRALIZED                pass  grep hardcoded URLs in src/api/sites + src/fixtures/sites (excluding endpoints): none
+R3  CONTROLLER_DEPENDENCY_CONTRACT       pass  AccountController.ts:12 and BookController.ts:6 take ApiClient
+R4  TEARDOWN_MIRRORS_SETUP               pass  workerUser: createUser -> deleteUser after use(); createdBook: addToCollection -> seed.teardown() after use()
+R5  MOCKS_USE_CENTRALIZED_ENDPOINTS      n/a   no mocks
+R6  CORRECT_FOLDER_PLACEMENT             pass  files under src/api/sites/demoqa/{controllers,endpoints,models}
+R7  NO_LIFECYCLE_INSTANTIATION_IN_SPEC   pass  TC07 spec: no new ApiClient/Controller, no request.*; uses injected bookController
+R8  LIFECYCLE_FIXTURE_NAMING_CONVENTION  pass  workerUser, cleanBookshelf, createdBook, bookController
+R9  TOKEN_REFRESH_IN_TEARDOWN            pass  authenticate() before each cleanup call (cleanBookshelf.emptyCollection, seedCollection.teardown, workerUser teardown)
+R10 API_CLIENT_STATUS_CHECKED            pass  any 2xx is success; non-2xx throws
+
+[api-setup-teardown-standard] ✅ All rules satisfied.   Created/Updated: none.
+Note: the skill reference text says fixtures use `Env.<site>Url`; this repo's fixtures use Env.baseUrl (BASE_URL), as the TC07 handoff requires -> reported as skill/prompt conflict.

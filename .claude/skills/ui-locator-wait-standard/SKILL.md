@@ -337,6 +337,8 @@ await expect(page.getByRole('status')).toHaveText('Saved');                // �
 **Why:** a failed soft assertion does not stop the test; the next action runs in the wrong state and fails with a misleading error. Soft assertions are for independent evidence only.
 **Auto-fix:** convert to a hard `expect()`.
 
+**Applicability inside M5:** R17 and R18 apply only where a polling loop exists (`expect.poll`, `toPass`, hand-rolled loop); report `n/a — no polling` for those two. R19 (timeout hierarchy) and R20 (diagnostic message) apply to every explicit timeout or long wait, polling or not (`waitForEvent`, custom `timeout`, per-project `timeout`): evaluate them separately, never fold them into "n/a". Use the exact rule names in reports.
+
 ### R17 — BOUNDED_POLLING (ERROR, MANUAL-FIX) · M5
 **Condition:** a condition-based wait has no explicit bound or is hand-rolled: `expect.poll` or `toPass` without `timeout` and `intervals`, or a `while` / `for` / recursive loop with `try/catch` and retries.
 **Fix:** use `expect.poll` (state value) or `expect(...).toPass` (block of assertions) with `timeout` and `intervals`. Poll through the API-layer controller (`api-setup-teardown-standard` R1).

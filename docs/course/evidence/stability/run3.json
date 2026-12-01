@@ -1,0 +1,2147 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Users\\carla.pena\\AppData\\Local\\Microsoft\\WinGet\\Packages\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\node-v24.20.0-win-x64\\node.exe",
+      "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--project=demoqa",
+      "test/ui/regression/sites/demoqa/books/TC07",
+      "--repeat-each=20",
+      "--workers=8",
+      "--reporter=list,json"
+    ],
+    "configFile": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\playwright.config.ts",
+    "rootDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 8
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test",
+        "testIgnore": [
+          "/[\\\\/]sites[\\\\/]demoqa[\\\\/]/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test",
+        "testIgnore": [
+          "/[\\\\/]sites[\\\\/]demoqa[\\\\/]/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test",
+        "testIgnore": [
+          "/[\\\\/]sites[\\\\/]demoqa[\\\\/]/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test-results",
+        "repeatEach": 20,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "demoqa",
+        "name": "demoqa",
+        "testDir": "C:/Users/carla.pena/mywebautomation-project/web-automationcourse/test",
+        "testIgnore": [],
+        "testMatch": [
+          "/[\\\\/]sites[\\\\/]demoqa[\\\\/]/"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test-results",
+        "repeatEach": 20,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "name": "demoqa",
+        "testDir": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test",
+        "snapshotDir": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 90000,
+        "use": {
+          "baseURL": "https://demoqa.com",
+          "headless": true,
+          "testIdAttribute": "data-test",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "demoqa"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 8,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "ui\\regression\\sites\\demoqa\\books\\TC07-replace-book-in-collection.spec.ts",
+      "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Books",
+          "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_0-1796058262299-z70tp (id 17903e51-420b-478d-a5e1-81b0c1e37dcf)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 49039,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 2004
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 5573
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 1965
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 147
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 571
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 3003
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 1396
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 3022
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 2233
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 1525
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 3067
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:04:16.179Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_0-1796058262299-z70tp (id 17903e51-420b-478d-a5e1-81b0c1e37dcf)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-716a82dc62d79750d592",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_1-1796058262349-jgw8m (id 98cd7e09-96f8-4a27-a028-0a2a09eb72f9)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 56392,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 3700
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 8701
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 1450
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 2398
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 887
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 2003
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 105
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 4174
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 727
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 893
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 2758
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:04:15.974Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_1-1796058262349-jgw8m (id 98cd7e09-96f8-4a27-a028-0a2a09eb72f9)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-5f761a65374190c14bae",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_2-1796058261818-pvxpx (id 40b5b0d2-bfa5-45d4-b108-3d31dbb7d60f)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 48118,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 2448
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 5300
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 1896
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 511
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 1814
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 1500
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 1629
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 1594
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 2942
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 1486
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 3841
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:04:15.741Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_2-1796058261818-pvxpx (id 40b5b0d2-bfa5-45d4-b108-3d31dbb7d60f)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-3417561d205af36db80a",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_3-1796058261992-qn2ms (id eaf0e558-1ab7-487d-bdf2-f716c56f7a53)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 50796,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 2497
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 5688
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 2261
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 258
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 255
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 3420
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 1043
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 4119
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 569
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 572
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 4690
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:04:15.976Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_3-1796058261992-qn2ms (id eaf0e558-1ab7-487d-bdf2-f716c56f7a53)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-74a58a3257a79e41794a",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_4-1796058262886-0spz8 (id 22f42bb7-56f7-4096-ac1c-66d1e594d3bc)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 45141,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 1306
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 4704
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 1326
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 1955
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 1609
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 4181
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 122
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 3234
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 1444
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 989
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 3034
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:04:16.424Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_4-1796058262886-0spz8 (id 22f42bb7-56f7-4096-ac1c-66d1e594d3bc)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-0551f350e071933ba343",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_5-1796058264171-9vwvg (id 1c613cb9-c46c-4552-ad7e-05ab59abb4e8)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 55228,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 1717
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 7009
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 7917
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 1131
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 830
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 2974
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 2703
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 2013
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 1133
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 804
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 2118
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:04:16.197Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_5-1796058264171-9vwvg (id 1c613cb9-c46c-4552-ad7e-05ab59abb4e8)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-01377a542be55862edc9",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_6-1796058262987-dbzdb (id a6e7ebe7-715f-4f97-aa0c-8c9aadf3fedc)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 50570,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 1795
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 6346
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 981
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 2454
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 420
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 1419
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 799
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 1666
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 1333
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 2151
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 3616
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:04:16.397Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_6-1796058262987-dbzdb (id a6e7ebe7-715f-4f97-aa0c-8c9aadf3fedc)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-cc16873e3abc28f55a4c",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_7-1796058262632-va10v (id f6ba5c19-fe24-427f-ab2e-1448ac47e03d)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 7,
+                      "status": "passed",
+                      "duration": 57785,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 4808
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 11439
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 3634
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 976
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 1041
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 2324
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 287
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 2459
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 672
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 910
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 4346
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:04:16.616Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_7-1796058262632-va10v (id f6ba5c19-fe24-427f-ab2e-1448ac47e03d)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-b67e94ddb66d399f7fb7",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_4-1796058331985-y8fgw (id e5d5279f-e73a-497d-9d51-493262b658e1)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 59695,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 2121
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 8312
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 1466
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 4745
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 334
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 3381
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 83
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 4208
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 1853
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 963
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 3003
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:05:26.185Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_4-1796058331985-y8fgw (id e5d5279f-e73a-497d-9d51-493262b658e1)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-55448c04e7e60752ec7b",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_0-1796058333623-2fe07 (id f7c1838b-922a-47d7-a37e-487c0d7f0a7d)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 52417,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 1447
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 8161
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 2061
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 759
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 930
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 5644
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 341
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 2034
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 2580
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 700
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 2068
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:05:27.666Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_0-1796058333623-2fe07 (id f7c1838b-922a-47d7-a37e-487c0d7f0a7d)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-5a90545317b26a159b2f",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_3-1796058332655-e7bwu (id 0df347c3-220b-4fe2-9750-d5ba1b90958f)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 53264,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 1088
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 4397
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 1711
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 3789
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 344
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 2461
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 1367
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 2556
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 1338
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 1800
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 5911
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:05:27.695Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_3-1796058332655-e7bwu (id 0df347c3-220b-4fe2-9750-d5ba1b90958f)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-062d6e45c75acd549a91",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": false,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_2-1796058332021-tglx2 (id 14f8b17b-6e9e-4b70-914d-d20289cb3d09)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 2,
+                      "status": "timedOut",
+                      "duration": 102694,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 90000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 90000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 90000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\src\\ui\\pages\\sites\\demoqa\\BookDetailPage.ts",
+                            "column": 18,
+                            "line": 31
+                          },
+                          "message": "Error: dialog.accept: Target page, context or browser has been closed\n\n   at ..\\src\\ui\\pages\\sites\\demoqa\\BookDetailPage.ts:31\n\n  29 |     const dialog = await dialogPromise;\n  30 |     const message = dialog.message();\n> 31 |     await dialog.accept();\n     |                  ^\n  32 |     return message;\n  33 |   }\n  34 | }\n    at BookDetailPage.addToCollection (C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\src\\ui\\pages\\sites\\demoqa\\BookDetailPage.ts:31:18)\n    at C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test\\ui\\regression\\sites\\demoqa\\books\\TC07-replace-book-in-collection.spec.ts:78:25\n    at C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test\\ui\\regression\\sites\\demoqa\\books\\TC07-replace-book-in-collection.spec.ts:77:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 1314
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 6166
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 1572
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 1020
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 831
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 2387
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 95
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 4412
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 2221
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 61562,
+                          "error": {
+                            "message": "Error: dialog.accept: Target page, context or browser has been closed",
+                            "stack": "Error: dialog.accept: Target page, context or browser has been closed\n    at BookDetailPage.addToCollection (C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\src\\ui\\pages\\sites\\demoqa\\BookDetailPage.ts:31:18)\n    at C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test\\ui\\regression\\sites\\demoqa\\books\\TC07-replace-book-in-collection.spec.ts:78:25\n    at C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test\\ui\\regression\\sites\\demoqa\\books\\TC07-replace-book-in-collection.spec.ts:77:7",
+                            "location": {
+                              "file": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\src\\ui\\pages\\sites\\demoqa\\BookDetailPage.ts",
+                              "column": 18,
+                              "line": 31
+                            },
+                            "snippet": "\u001b[90m   at \u001b[39m..\\src\\ui\\pages\\sites\\demoqa\\BookDetailPage.ts:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m     \u001b[36mconst\u001b[39m dialog \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m dialogPromise\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m     \u001b[36mconst\u001b[39m message \u001b[33m=\u001b[39m dialog\u001b[33m.\u001b[39mmessage()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39maccept()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[36mreturn\u001b[39m message\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m   }\n \u001b[90m 34 |\u001b[39m }\u001b[0m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:05:27.078Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_2-1796058332021-tglx2 (id 14f8b17b-6e9e-4b70-914d-d20289cb3d09)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test-results\\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat11\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test-results\\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat11\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-e0cbb5bdea14fa9cf331",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_6-1796058335941-fkrg9 (id faeda9e1-a41e-4316-83b6-37050d2ac962)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 62230,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 4439
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 8638
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 7510
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 2724
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 733
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 1934
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 63
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 1651
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 1058
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 584
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 1926
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:05:27.774Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_6-1796058335941-fkrg9 (id faeda9e1-a41e-4316-83b6-37050d2ac962)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-95e2bf0e73d0d4a5fc26",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_1-1796058338405-wy4w1 (id 92e2a0e5-a3b3-4242-9e6f-353bfa56e670)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 54987,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 3566
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 7130
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 3817
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 2037
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 227
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 1473
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 1168
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 5094
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 1093
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 754
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 2018
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:05:32.302Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_1-1796058338405-wy4w1 (id 92e2a0e5-a3b3-4242-9e6f-353bfa56e670)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-fbde9fe4e957d3a0305e",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_5-1796058340521-emr4t (id a3ab752a-41cf-4269-8fd7-3e309054cfea)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 64383,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 4582
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 9274
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 7951
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 126
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 324
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 2689
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 116
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 3476
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 1816
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 1143
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 2032
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:05:32.389Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_5-1796058340521-emr4t (id a3ab752a-41cf-4269-8fd7-3e309054cfea)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-411013b10de3f8d0861a",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": true,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "worker-user",
+                      "description": "qa_user_7-1796058343157-mstem (id 36134d89-e779-4def-b448-94a29be0c0c5)"
+                    },
+                    {
+                      "type": "book-a",
+                      "description": "9781449325862"
+                    },
+                    {
+                      "type": "book-b",
+                      "description": "9781449331818"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 7,
+                      "status": "passed",
+                      "duration": 57796,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Open /login; the username input is visible",
+                          "duration": 2110
+                        },
+                        {
+                          "title": "2. Log in with the worker account; the URL path is /profile",
+                          "duration": 8509
+                        },
+                        {
+                          "title": "3. Open /profile; the username value is the worker account",
+                          "duration": 6649
+                        },
+                        {
+                          "title": "4. Read the books table; exactly 1 row with title = bookA",
+                          "duration": 1546
+                        },
+                        {
+                          "title": "5. Click the delete icon for bookA; the dialog shows OK",
+                          "duration": 429
+                        },
+                        {
+                          "title": "6. Click OK; the alert is \"Book deleted.\" and the dialog closes",
+                          "duration": 1715
+                        },
+                        {
+                          "title": "7. Read the books table; bookA rows = 0, total rows = 0",
+                          "duration": 148
+                        },
+                        {
+                          "title": "8. Open /books; the catalog lists bookB",
+                          "duration": 2389
+                        },
+                        {
+                          "title": "9. Click the title bookB; the URL query search = bookB isbn and the detail Title = bookB",
+                          "duration": 700
+                        },
+                        {
+                          "title": "10. Click \"Add To Your Collection\"; the alert is \"Book added to your collection.\"",
+                          "duration": 1157
+                        },
+                        {
+                          "title": "11. Open /profile; bookB row present, bookA rows = 0, total rows = 1",
+                          "duration": 2340
+                        }
+                      ],
+                      "startTime": "2026-11-30T17:05:32.913Z",
+                      "annotations": [
+                        {
+                          "type": "worker-user",
+                          "description": "qa_user_7-1796058343157-mstem (id 36134d89-e779-4def-b448-94a29be0c0c5)"
+                        },
+                        {
+                          "type": "book-a",
+                          "description": "9781449325862"
+                        },
+                        {
+                          "type": "book-b",
+                          "description": "9781449331818"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-933f459be78a0708d845",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": false,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 422,
+                      "error": {
+                        "message": "Error: browserContext.newPage: Target crashed ",
+                        "stack": "Error: browserContext.newPage: Target crashed "
+                      },
+                      "errors": [
+                        {
+                          "message": "Error: browserContext.newPage: Target crashed "
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T17:06:38.602Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test-results\\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat16\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test-results\\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat16\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-a781658dfeaee9b27fc5",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": false,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": 17,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 2,
+                      "error": {
+                        "message": "Error: browserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\carla.pena\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1248\\chrome-headless-shell-win64\\chrome-headless-shell.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\\Users\\CARLA~1.PEN\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-oW0yFe --remote-debugging-pipe --no-startup-window\n<launched> pid=12620\nCall log:\n\u001b[2m  - <launching> C:\\Users\\carla.pena\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1248\\chrome-headless-shell-win64\\chrome-headless-shell.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\\Users\\CARLA~1.PEN\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-oW0yFe --remote-debugging-pipe --no-startup-window\u001b[22m\n\u001b[2m  - <launched> pid=12620\u001b[22m\n\u001b[2m  - [pid=12620] <gracefully close start>\u001b[22m\n\u001b[2m  - [pid=12620] <kill>\u001b[22m\n\u001b[2m  - [pid=12620] <will force kill>\u001b[22m\n\u001b[2m  - [pid=12620] <process did exit: exitCode=3221225794, signal=null>\u001b[22m\n\u001b[2m  - [pid=12620] starting temporary directories cleanup\u001b[22m\n\u001b[2m  - [pid=12620] finished temporary directories cleanup\u001b[22m\n\u001b[2m  - [pid=12620] <gracefully close end>\u001b[22m\n",
+                        "stack": "Error: browserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\carla.pena\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1248\\chrome-headless-shell-win64\\chrome-headless-shell.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\\Users\\CARLA~1.PEN\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-oW0yFe --remote-debugging-pipe --no-startup-window\n<launched> pid=12620\nCall log:\n\u001b[2m  - <launching> C:\\Users\\carla.pena\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1248\\chrome-headless-shell-win64\\chrome-headless-shell.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\\Users\\CARLA~1.PEN\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-oW0yFe --remote-debugging-pipe --no-startup-window\u001b[22m\n\u001b[2m  - <launched> pid=12620\u001b[22m\n\u001b[2m  - [pid=12620] <gracefully close start>\u001b[22m\n\u001b[2m  - [pid=12620] <kill>\u001b[22m\n\u001b[2m  - [pid=12620] <will force kill>\u001b[22m\n\u001b[2m  - [pid=12620] <process did exit: exitCode=3221225794, signal=null>\u001b[22m\n\u001b[2m  - [pid=12620] starting temporary directories cleanup\u001b[22m\n\u001b[2m  - [pid=12620] finished temporary directories cleanup\u001b[22m\n\u001b[2m  - [pid=12620] <gracefully close end>\u001b[22m\n"
+                      },
+                      "errors": [
+                        {
+                          "message": "Error: browserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\carla.pena\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1248\\chrome-headless-shell-win64\\chrome-headless-shell.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\\Users\\CARLA~1.PEN\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-oW0yFe --remote-debugging-pipe --no-startup-window\n<launched> pid=12620\nCall log:\n\u001b[2m  - <launching> C:\\Users\\carla.pena\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1248\\chrome-headless-shell-win64\\chrome-headless-shell.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\\Users\\CARLA~1.PEN\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-oW0yFe --remote-debugging-pipe --no-startup-window\u001b[22m\n\u001b[2m  - <launched> pid=12620\u001b[22m\n\u001b[2m  - [pid=12620] <gracefully close start>\u001b[22m\n\u001b[2m  - [pid=12620] <kill>\u001b[22m\n\u001b[2m  - [pid=12620] <will force kill>\u001b[22m\n\u001b[2m  - [pid=12620] <process did exit: exitCode=3221225794, signal=null>\u001b[22m\n\u001b[2m  - [pid=12620] starting temporary directories cleanup\u001b[22m\n\u001b[2m  - [pid=12620] finished temporary directories cleanup\u001b[22m\n\u001b[2m  - [pid=12620] <gracefully close end>\u001b[22m\n"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T17:06:39.887Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test-results\\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat17\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\carla.pena\\mywebautomation-project\\web-automationcourse\\test-results\\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat17\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-d3ecfaab81472ab8db23",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": false,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "failed",
+                      "duration": 0,
+                      "error": {
+                        "message": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+                      },
+                      "errors": [
+                        {
+                          "message": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T17:06:42.220Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-41447a67aa524af3ea56",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "TC07: Replace a book in the user's collection",
+              "ok": false,
+              "tags": [
+                "mutates-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "demoqa",
+                  "projectName": "demoqa",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "failed",
+                      "duration": 0,
+                      "error": {
+                        "message": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+                      },
+                      "errors": [
+                        {
+                          "message": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T17:06:45.212Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0457cdbfea52091b8886-26fe8e0b257342b99039",
+              "file": "ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts",
+              "line": 5,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-30T17:04:14.503Z",
+    "duration": 188157.225,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 5,
+    "flaky": 0
+  }
+}
