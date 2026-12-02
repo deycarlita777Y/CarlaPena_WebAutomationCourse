@@ -1,0 +1,14 @@
+Teardown proof — TC07 (raw/run-teardown-verified.txt, 1 passed, 26.5 s)
+
+Method: the workerUser fixture teardown (src/fixtures/sites/demoqa.fixtures.ts) does
+  1. authenticate (fresh token)  2. DELETE /Account/v1/User/{id} (ApiClient throws on non-2xx, so a failure fails the run)
+  3. re-login with the same credentials; the run fails if the account still exists.
+
+Recorded result (from the run output):
+  [teardown] user qa_user_0-1796082503298-3ljll (83bc0ab3-88fa-4000-8a6c-5c09d507f843) — before delete: HTTP 200, exists=true; DELETE ok; after delete: HTTP 200, exists=false
+  (latest run, 29.3 s; the first verified run used user 11e14c26-... and only logged the "after" check)
+
+Behaviour of the API, checked with a throwaway user (not the test user):
+  login before delete: 200 with userId in body; DELETE: 204; login after delete: 200 with EMPTY body.
+  So existence is decided by the presence of userId, not by the status code.
+

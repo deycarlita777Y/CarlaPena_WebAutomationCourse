@@ -48,6 +48,8 @@ Issue: <one sentence>
 Fix:   <one sentence> | AUTO-APPLIED | MANUAL — <what is needed from the user>
 ```
 
+Final summary line (always): `[spec-standards] ✅ All rules satisfied.` or `X violations — Y auto-applied — Z manual: <list>`. Use the exact rule names from the headings below (e.g. `DESCRIBE_MATCHES_FEATURE_FOLDER`).
+
 ## Rules
 
 ### R1 — FOLDER_STRUCTURE (ERROR, AUTO-FIX)

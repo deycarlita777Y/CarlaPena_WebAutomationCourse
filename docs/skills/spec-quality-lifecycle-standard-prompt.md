@@ -492,7 +492,7 @@ next run.
 ```typescript
 // fixture: clean before AND after
 cleanBookshelf: async ({ request }, use) => {
-  const client = new ApiClient(request, Env.demoqaUrl);
+  const client = new ApiClient(request, Env.baseUrl);
   const account = new AccountController(client);
   const books = new BookController(client);
 

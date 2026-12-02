@@ -1,0 +1,17 @@
+API GET /BookStore/v1/Books status: 200
+catalog titles: ["Git Pocket Guide","Learning JavaScript Design Patterns","Designing Evolvable Web APIs with ASP.NET","Speaking JavaScript","You Don't Know JS","Programming JavaScript Applications","Eloquent JavaScript, Second Edition","Understanding ECMAScript 6"]
+/login UserName placeholder count: 1
+/login Password placeholder count: 1
+/login button Login count: 1
+/books rows-with-link count: 8
+/books link "Learning JavaScript Design Patterns" exact count: 1
+/books href of bookB link: /books?search=9781449331818
+/books isbn of bookB (API): 9781449331818
+/books frames: ["https://demoqa.com/books"]
+detail URL: https://demoqa.com/books?search=9781449331818
+detail #title-wrapper count: 1
+detail #userName-value count (page): 8
+detail #title-wrapper #userName-value count: 1
+detail title text: Learning JavaScript Design Patterns
+detail button Add To Your Collection count (anonymous): 0
+detail button Back To Book Store count: 1

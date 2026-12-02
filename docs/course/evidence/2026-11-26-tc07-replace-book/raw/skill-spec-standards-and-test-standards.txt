@@ -1,0 +1,31 @@
+[spec-standards] (mapped from the prompt's spec-organisation-standard) — TC07 spec, run 2, 2026-11-29
+R1 FOLDER_STRUCTURE            pass  test/ui/regression/sites/demoqa/books/ (testRoot = test/, suite = regression, site = demoqa, feature = books) — matches TC07 "Suite: regression"
+R2 FILE_NAMING_CONVENTION      pass  TC07-replace-book-in-collection.spec.ts: 4 kebab words, two-digit padding (demoqa site convention), N equals the N in test('TC07: …') and in the TC doc section
+R3 DESCRIBE_MATCHES_FOLDER     pass  describe 'Books' = PascalCase of books/
+R4 TC_ID_NAMING_CONVENTION     pass  test('TC07: Replace a book in the user's collection')
+R5 USE_TEST_STEP               pass  11 test.step() blocks numbered 1-11 matching the handoff; no "// Step N:" comments
+Path and name: no mismatch.
+Traceability: BOOKS-14 -> TC07 -> TC07-replace-book-in-collection.spec.ts -> describe 'Books' -> 'TC07: Replace a book in the user's collection'.
+
+[test-standards] — changed/used files
+R1 aliases only            pass  grep "from '\.{1,2}/" in the spec, books.data.ts and the demoqa POs: none
+R2 import from @fixtures   pass  spec imports { test, expect } from '@fixtures'
+R3 no beforeEach           pass
+R4 PO fixtures registered  pass  bookStorePage, bookStoreLoginPage, bookDetailPage, profilePage in demoqa.fixtures.ts
+R5 site folders            pass  spec, POs (src/ui/pages/sites/demoqa), data (src/data/sites/demoqa), fixtures, api (src/api/sites/demoqa)
+R6 describe wrapper        pass
+R7 no cross-spec imports   pass
+R8 no hardcoded creds      pass  workerUser fixture
+R9 only @playwright/test   pass
+Conflict reported: test-standards "How to tell which site a spec belongs to" step 1 expects Env.demoqaUrl; the repo/handoff use Env.baseUrl (BASE_URL). Site detected through step 3 (fixtures bookStorePage etc.).
+
+[pom-architect] (mapped from ui-pom-standard)
+R1 extend BasePage         pass  4 demoqa POs
+R2 locators as getters     pass  (parameterised locators are methods: bookRowByTitle, deleteIconForBook, bookLinkByTitle)
+R3 actions async           pass
+R4 no page.* in test body  pass  grep "page\." in the spec: none (only expect(page).toHaveURL)
+R5 navigate uses baseURL   pass  BasePage.navigate(path) -> page.goto(path)
+R6 expect only in specs    pass  grep expect in src/ui/pages: none
+R7 folder placement        pass
+R8 no creds/data in POs    pass
+0 violations.

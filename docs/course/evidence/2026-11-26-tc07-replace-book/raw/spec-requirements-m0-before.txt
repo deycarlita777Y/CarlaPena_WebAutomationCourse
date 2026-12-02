@@ -1,0 +1,43 @@
+[spec-requirements-standard] ASSESSMENT  (M0, read-only)
+─────────────────────────────────────────
+Run date: 2026-11-28
+File: docs/test-cases/demoqa/book-store-crud-test-cases.md
+Target: TC07 only. State assessed = working copy BEFORE any edit of this run
+        (includes the uncommitted 2026-11-26 M2 edits from the previous run 1;
+        git HEAD differs, see run1-specify.md section 1).
+Weights: ERROR = 3, WARNING = 1, total = 31
+
+Rule results
+  Q1  TC_METADATA_COMPLETE         ERROR    pass  (BOOKS-14, Medium, regression, positive, Automatable)
+  Q2  OBJECTIVE_STATED             WARNING  pass
+  Q3  PRECONDITIONS_PROVISIONED    ERROR    pass  (P1 workerUser/worker, P2 createdBook/test, P3 fresh context/test)
+  Q4  TEST_DATA_DECLARED           ERROR    pass  (every value has class + source; password never written)
+  Q5  ONE_ACTION_PER_STEP          WARNING  pass
+  Q6  EXACT_ORACLE                 ERROR    pass  (async steps 2, 6, 10 state terminal + failure states)
+  Q7  DETERMINISTIC_ORACLE         ERROR    pass
+  Q8  VERIFIABLE_ORACLE            ERROR    FAIL  siteUrl reference: the data table and M4 handoff name `BASE_URL`
+                                                  as the siteUrl source and say it "must resolve to the demoqa
+                                                  site". Per the run prompt (and per the code: demoqa.fixtures.ts,
+                                                  playwright.config.ts demoqa project) the demoqa base URL is
+                                                  `Env.demoqaUrl` (env var DEMOQA_URL). BASE_URL belongs to a
+                                                  different site in this repo (.env.example: saucedemo), so the
+                                                  reference is not guaranteed to exist for demoqa.
+  Q9  POSTCONDITIONS_DEFINED       ERROR    pass
+  Q10 INDEPENDENT_TC               ERROR    pass
+  Q11 ENV_AGNOSTIC_STEPS           WARNING  pass  (relative paths only)
+  Q12 AUTOMATION_DECISION          WARNING  pass
+  Q13 STEP_REFERENCES_VALID        ERROR    pass  (steps 1-11, no gaps)
+
+TC07  90%  Needs refinement   top gaps: Q8
+      (28/31 = 90.3%; grade is not Ready because an ERROR rule failed)
+Average: 90%   Ready: 0/1
+Most frequent gaps: Q8 (1)
+Recommended next mode: M2 on TC07
+
+Notes (not scored)
+  - Q6 step 5: "confirmation dialog is shown with an OK button" is presence-only; the dialog title
+    ("Delete Book") is behind login and unobservable read-only, so no exact value can be stated. Not failed.
+  - Change log still contains the first-pass entry "Q1 - requirement ID unknown -> TBD" followed by a later
+    entry setting BOOKS-14. History only; the TC has no TBD placeholder.
+  - Risks note item (2) ("the spec and fixtures resolve the site URL from Env.demoqaUrl, not BASE_URL")
+    exists only because the 2026-11-26 edit moved the TC to BASE_URL; it disappears once Q8 is fixed.

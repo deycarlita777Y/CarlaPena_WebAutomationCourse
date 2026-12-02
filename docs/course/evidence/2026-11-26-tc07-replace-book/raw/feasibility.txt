@@ -1,0 +1,49 @@
+FEASIBILITY (read-only) - TC07 Replace a book in the user's collection
+Observation date: 2026-11-28 (anonymous only: no account created, no login, no form submitted)
+Base URL observed: https://demoqa.com (DEMOQA_URL default for TEST_ENV=local; .env BASE_URL also resolves to https://demoqa.com on this machine, .env.example BASE_URL = https://www.saucedemo.com/)
+
+=== Source 1: public GET  https://demoqa.com/BookStore/v1/Books   (curl, HTTP 200, 2026-11-28) ===
+books: 8
+0 9781449325862 Git Pocket Guide
+1 9781449331818 Learning JavaScript Design Patterns
+2 9781449337711 Designing Evolvable Web APIs with ASP.NET
+3 9781449365035 Speaking JavaScript
+4 9781491904244 You Don't Know JS
+5 9781491950296 Programming JavaScript Applications
+6 9781593275846 Eloquent JavaScript, Second Edition
+7 9781593277574 Understanding ECMAScript 6
+
+=== Source 2: Chromium anonymous page probe (Playwright, headless, 2026-11-28) ===
+LOGIN url=https://demoqa.com/login
+LOGIN inputs=["userName:text","password:password"]
+LOGIN buttons=[":","login:Login","newUser:New User"]
+LOGIN iframes=[]
+LOGIN recaptcha elements=0
+BOOKS first links=["/books?search=9781449325862 | Git Pocket Guide","/books?search=9781449331818 | Learning JavaScript Design Patterns","/books?search=9781449337711 | Designing Evolvable Web APIs with ASP.NET"]
+BOOKS iframes=[]
+DETAIL url=https://demoqa.com/books?search=9781449331818
+DETAIL title=Learning JavaScript Design Patterns
+DETAIL buttons=["","Login","Back To Book Store"]
+DETAIL recaptcha elements=0
+
+Probe notes: a first attempt used a wrong catalog selector and timed out (probe defect, not a site fact); the
+selector was fixed and the run above is the second attempt. Ad iframes are not guaranteed to load in headless
+mode: today's 0 iframes differs from the 2026-11-26 run (reCAPTCHA aframe + ad iframes seen) - ads are
+non-deterministic, so absence today is not proof of absence in run 2.
+
+=== Source 3: existing project files / notes (not live) ===
+- src/pages (ProfilePage): locators for role=dialog name "Delete Book", OK button; confirmDeletion() / addToCollection() handle the native `dialog` event.
+- docs/wiki/manual/notes-trigger-TC07-TC08-TaskModule8-9.md (2026-11-25): DOM inspection + 15/15 repeat run of TC02, TC07, TC08.
+- src/fixtures/sites/demoqa.fixtures.ts: workerUser, cleanBookshelf, createdBook, bookController use Env.demoqaUrl.
+
+=== Per critical step ===
+Step                              Evidence                                                                   Result
+Login form                        Source 2, 2026-11-28: inputs userName/password, buttons Login/New User     Automatable
+Delete-confirmation dialog        Behind login - NOT observable read-only. Source 3 (2026-11-25)             [ASSUMPTION] unchanged
+Alert after delete                Behind login - NOT observable read-only. Source 3 (2026-11-25)             [ASSUMPTION] unchanged
+Alert after add                   Behind login - NOT observable read-only. Source 3 (2026-11-25); the anonymous detail page shows only Login / Back To Book Store buttons (Source 2), so "Add To Your Collection" itself was not observed   [ASSUMPTION] unchanged
+Catalog discovery of Book B       Source 1, 2026-11-28: 8 books, stable index order within the call; Book A = [0], Book B = [1] same call    Automatable
+Detail link / URL                 Source 2, 2026-11-28: href /books?search=<isbn>; click lands on same URL; detail title = book title    Automatable
+Bot protection / ads / iframes    Source 2, 2026-11-28: no iframe, no recaptcha element on /login, /books, detail. 2026-11-26 run saw an invisible reCAPTCHA frame and ad iframes. No visible challenge either day    Automatable, no workaround; nothing bypassed, stubbed or disabled
+
+DECISION: Automatable (equals the TC07 Automation field). Two behind-login items remain [ASSUMPTION]s and are carried as open questions.

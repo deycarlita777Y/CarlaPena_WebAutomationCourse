@@ -66,7 +66,9 @@ export default defineConfig({
       // Fixture setup/teardown (API calls to the remote demoqa.com) counts inside the test timeout:
       // a mutating TC takes ~16s of fixtures + ~12s of steps, so the 30s default fails intermittently.
       timeout: 90_000,
-      use: { ...devices['Desktop Chrome'], baseURL: Env.demoqaUrl },
+      // baseURL is inherited from the shared `use` above (Env.baseUrl = BASE_URL): run this project with
+      // BASE_URL=https://demoqa.com (e.g. TEST_ENV=demoqa with a .env.demoqa file, or the shell variable).
+      use: { ...devices['Desktop Chrome'] },
     },
 
     /* Test against mobile viewports. */

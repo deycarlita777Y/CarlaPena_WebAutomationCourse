@@ -1,0 +1,35 @@
+[spec-data-standard] MATURITY ASSESSMENT  (run 2, 2026-11-29, M0-M3 read-only scan, TC07 only)
+─────────────────────────────────────────
+Resolved: data=src/data/sites/demoqa/ config=src/config/Env.ts fixtures=src/fixtures/sites/demoqa.fixtures.ts testRoot=test/
+Site: demoqa   Level: 4 — Self-provisioned (for TC07's data path)
+  Data inventory (TC07): 4 reference (bookA, bookB, bookBIsbn, collectionSize) + 2 reference messages (bookAlerts.deleted/added)
+                         · 1 environment (siteUrl = Env.baseUrl) · 1 transactional (credentials) · 0 secret · 0 simulated
+  Blockers to level 4+: none for TC07
+
+M1 Parallel isolation
+  R1  NO_SHARED_MUTABLE_IDENTITY  pass  workerUser = one API-created account per worker (scope: 'worker', buildWorkerUser(parallelIndex))
+  R2  UNIQUE_CREATED_DATA         pass  username via uniqueName('user', parallelIndex); password random (auth.data.ts)
+  R3  TEST_DATA_PREFIXED          pass  (uniqueName; prefix verified in M5 orphan check, see teardown-proof)
+  R4  PARALLELISM_NOT_SUPPRESSED  pass  no workers:1 / serial in the demoqa project (workers set only on the CLI)
+  R5  NO_GLOBAL_STATE_ASSERTION   pass  toHaveCount(1) / toHaveCount(0) on the collection the test owns (createdBook, per-worker account)
+  R15 SINGLE_SESSION_PER_IDENTITY WARN-known  UI login (step 2) + API authenticate in fixtures; fixtures re-authenticate before every
+                                  cleanup call (cleanBookshelf.emptyCollection, seedCollection.teardown, workerUser teardown). Residual risk:
+                                  a second worker cannot log in as this identity (one account per worker).
+M2 Sourcing
+  R6  TYPED_DATA_SOURCE           pass  no JSON/CSV
+  R7  DATA_OUTSIDE_SPEC           pass  messages/size from @data/sites/demoqa/books.data
+  R8  DATA_DRIVEN_TITLES_UNIQUE   n/a   single TC, no loop
+M3 Environment portability
+  R9  ENV_RESOLVED_FROM_CONFIG    pass  grep process.env outside src/config: none
+  R10 NO_ENV_SPECIFIC_LITERALS    pass  grep "https?://|9781" in spec + src/data/sites/demoqa: none; bookB/bookBIsbn come from API discovery
+  R11 DATA_IMPACT_TAGGED          pass  @mutates-data present in the spec
+  R12 SCOPED_AND_GUARDED_CLEANUP  pass  removeBooks(): deleteAll only when Env.allowDestructiveCleanup, else deleteOne per listed book; account removed by workerUser
+  Environment Readiness Map: only one environment (local) -> map, not a per-environment run
+    E1 done  E2 done (Env validation)  E3 done (relative paths, BASE_URL)  E4 done  E5 done (workerUser)  E6 done (discovery)
+    E7 done  E8 done  E9 done  E10 n/a (CI out of scope)
+
+Open item for M4 (executed in Stage 4): R13 EXPECTED_VALUE_FROM_CONTROLLED_SOURCE
+  step 9 of the spec asserts only the detail title; the handoff oracle also requires URL query search = {bookBIsbn}
+  -> MANUAL-FIX: extend otherBookTitle() (single caller) to expose the ISBN, assert the URL in the spec.
+
+Recommended next mode: M4 (Stage 4), M5 (Stage 5)

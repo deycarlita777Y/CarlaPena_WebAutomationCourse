@@ -1,0 +1,1949 @@
+
+Running 135 tests using 8 workers
+
+  ok   1 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (44.2s)
+  x    8 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (38.1s)
+  ok   5 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (46.9s)
+  ok   6 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (50.8s)
+  x    2 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (46.1s)
+  ok   4 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (53.7s)
+  ok   7 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (51.7s)
+  ok   3 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (55.3s)
+  ok  13 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (43.4s)
+  x    9 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (48.5s)
+  ok  11 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (53.8s)
+  ok  14 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (48.3s)
+  x   12 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (50.1s)
+  ok  10 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (1.1m)
+  ok  16 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (54.8s)
+  ok  15 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (1.1m)
+  ok  17 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (1.0m)
+  ok  20 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (1.2m)
+  ok  21 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (1.2m)
+  ok  19 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (1.4m)
+  ok  18 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (1.6m)
+  ok  24 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (1.1m)
+  x   22 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (1.1m)
+  ok  23 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (1.3m)
+  x   29 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (10.7s)
+  x   32 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (11.6s)
+  x   33 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (9.6s)
+  x   34 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (1.7s)
+  ok  36 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (5.7s)
+  ok  35 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (6.2s)
+  x   37 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (4.7s)
+  x   28 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (5.2s)
+  x   38 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (11.7s)
+  x   40 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (7.3s)
+  x   41 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (2.0s)
+  x   39 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (10.9s)
+  x   43 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (3.8s)
+  ok  42 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (7.5s)
+  ok  44 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (6.1s)
+  x   46 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (2.7s)
+  x   30 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (6.3s)
+  x   31 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (5.4s)
+  x   45 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (7.4s)
+  ok  48 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (6.3s)
+  x   51 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (2.5s)
+  x   47 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (10.9s)
+  ok  49 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (6.3s)
+  x   52 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (2.5s)
+  ok  50 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (7.7s)
+  x   53 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (7.7s)
+  ok  55 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (5.9s)
+  ok  56 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (5.9s)
+  ok  57 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (5.8s)
+  ok  58 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (5.1s)
+  x   54 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (12.1s)
+  ok  62 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (4.7s)
+  ok  63 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (5.0s)
+  x   59 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (11.0s)
+  x   61 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (10.8s)
+  ok  64 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (5.4s)
+  x   60 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (11.9s)
+  ok  65 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (5.4s)
+  x   27 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (12.3s)
+  ok  69 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (5.8s)
+  ok  70 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (6.4s)
+  ok  71 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (5.9s)
+  x   66 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (11.2s)
+  x   67 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (9.7s)
+  x   68 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (10.0s)
+  ok  72 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (7.0s)
+  ok  75 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (5.8s)
+  ok  77 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (6.7s)
+  ok  78 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (5.9s)
+  ok  79 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (5.6s)
+  x   73 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (12.8s)
+  x   74 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (11.2s)
+  x   76 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (11.5s)
+  ok  82 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (5.2s)
+  ok  85 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (5.0s)
+  ok  84 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (6.4s)
+  x   80 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (10.6s)
+  x   81 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (10.9s)
+  ok  86 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (5.7s)
+  x   83 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (12.2s)
+  ok  90 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (4.2s)
+  ok  91 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (4.6s)
+  ok  92 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (5.0s)
+  ok  93 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (5.2s)
+  x   87 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (12.7s)
+  x   89 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (10.9s)
+  x   88 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (13.0s)
+  ok  99 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (4.6s)
+  ok  97 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (6.4s)
+  ok  98 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (7.6s)
+  x   94 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (11.3s)
+  ok 100 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (5.4s)
+  x   95 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (12.2s)
+  x   96 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (11.9s)
+  x   26 [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data (1.5m)
+  ok 104 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (4.8s)
+  ok 103 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (7.6s)
+  ok 101 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (10.2s)
+  ok 102 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (8.3s)
+  ok 106 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (5.6s)
+  ok 105 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (6.0s)
+  ok 107 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (6.2s)
+  x   25 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (3.0m)
+  ok 108 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (7.1s)
+  ok 113 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (6.2s)
+  ok 112 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (6.4s)
+  ok 109 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (7.8s)
+  ok 114 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (4.5s)
+  ok 111 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (11.1s)
+  ok 115 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (7.1s)
+  ok 116 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (5.1s)
+  ok 110 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (14.9s)
+  ok 117 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (5.4s)
+  ok 118 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (6.6s)
+  ok 119 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (6.1s)
+  ok 120 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (5.7s)
+  ok 121 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (5.6s)
+  ok 123 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (5.9s)
+  ok 122 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (6.7s)
+  ok 125 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (5.0s)
+  ok 124 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (5.8s)
+  ok 126 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (5.3s)
+  ok 129 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (4.5s)
+  ok 128 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (5.8s)
+  ok 127 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B (6.0s)
+  ok 130 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:59:7 › L01 placeholder vs CSS vs .nth() › field added before it (e.g. "Email"): placeholder still right, nth(0) fills the WRONG field (6.0s)
+  ok 131 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input (6.1s)
+  ok 132 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book (6.8s)
+  ok 133 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not (6.5s)
+  ok 134 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract (4.7s)
+  ok 135 [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) (4.8s)
+
+
+  1) [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data › 4. Read the books table; exactly 1 row with title = bookA 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      39 |
+      40 |       await test.step('4. Read the books table; exactly 1 row with title = bookA', async () => {
+    > 41 |         await expect(profilePage.bookRows).toHaveCount(singleBookCollection.size);
+         |                                            ^
+      42 |         await expect(profilePage.bookRowByTitle(bookA)).toBeVisible();
+      43 |       });
+      44 |
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:41:44
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:40:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat3\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat3\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat3\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat3\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data › 4. Read the books table; exactly 1 row with title = bookA 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      39 |
+      40 |       await test.step('4. Read the books table; exactly 1 row with title = bookA', async () => {
+    > 41 |         await expect(profilePage.bookRows).toHaveCount(singleBookCollection.size);
+         |                                            ^
+      42 |         await expect(profilePage.bookRowByTitle(bookA)).toBeVisible();
+      43 |       });
+      44 |
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:41:44
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:40:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat6\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat6\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat6\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat6\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+
+    Test timeout of 90000ms exceeded while setting up "createdBook".
+
+    Error: POST /BookStore/v1/Books failed — status 504: <html>
+    <head><title>504 Gateway Time-out</title></head>
+    <body>
+    <center><h1>504 Gateway Time-out</h1></center>
+    <hr><center>nginx/1.17.10 (Ubuntu)</center>
+    </body>
+    </html>
+    <!-- a padding to disable MSIE and Chrome friendly error page -->
+    <!-- a padding to disable MSIE and Chrome friendly error page -->
+    <!-- a padding to disable MSIE and Chrome friendly error page -->
+    <!-- a padding to disable MSIE and Chrome friendly error page -->
+    <!-- a padding to disable MSIE and Chrome friendly error page -->
+    <!-- a padding to disable MSIE and Chrome friendly error page -->
+
+
+       at ..\src\api\client\ApiClient.ts:32
+
+      30 |     if (!response.ok()) {
+      31 |       const body = await response.text().catch(() => '');
+    > 32 |       throw new Error(`${method} ${url} failed — status ${response.status()}: ${body}`);
+         |             ^
+      33 |     }
+      34 |   }
+      35 |
+        at ApiClient.check (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\api\client\ApiClient.ts:32:13)
+        at ApiClient.post (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\api\client\ApiClient.ts:44:5)
+        at BookController.addToCollection (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\api\sites\demoqa\controllers\BookController.ts:17:5)
+        at seedCollection (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\fixtures\sites\demoqa.fixtures.ts:140:3)
+        at Object.createdBook (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\fixtures\sites\demoqa.fixtures.ts:113:18)
+
+    Tearing down "cleanBookshelf" exceeded the test timeout of 90000ms.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat12\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat12\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat12\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat12\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+
+    Error: apiRequestContext.post: read ECONNRESET
+    Call log:
+      - → POST https://demoqa.com/Account/v1/Login
+        - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36
+        - accept: */*
+        - accept-encoding: gzip,deflate,br
+        - content-type: application/json
+        - content-length: 70
+
+
+       at ..\src\api\client\ApiClient.ts:43
+
+      41 |
+      42 |   async post<T>(url: string, data: unknown): Promise<T> {
+    > 43 |     const response = await this.request.post(this.baseUrl + url, { data, headers: this.buildHeaders() });
+         |                                         ^
+      44 |     await this.check('POST', url, response);
+      45 |     return response.json() as Promise<T>;
+      46 |   }
+        at ApiClient.post (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\api\client\ApiClient.ts:43:41)
+        at AccountController.authenticate (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\api\sites\demoqa\controllers\AccountController.ts:17:49)
+        at emptyCollection (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\fixtures\sites\demoqa.fixtures.ts:87:38)
+        at Object.cleanBookshelf (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\fixtures\sites\demoqa.fixtures.ts:95:11)
+
+    Fixture "workerUser" timeout of 90000ms exceeded during teardown.
+
+       at ..\src\fixtures\sites\demoqa.fixtures.ts:30
+
+      28 | };
+      29 |
+    > 30 | export const test = base.extend<DemoqaFixtures, DemoqaWorkerFixtures>({
+         |                          ^
+      31 |   // Created through the API once per worker, deleted when the worker ends (scoped teardown, R12).
+      32 |   workerUser: [
+      33 |     async ({ playwright }, use, workerInfo) => {
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\fixtures\sites\demoqa.fixtures.ts:30:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat13\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat13\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat13\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat13\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+
+    Error: apiRequestContext.post: read ECONNRESET
+    Call log:
+      - → POST https://demoqa.com/Account/v1/GenerateToken
+        - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36
+        - accept: */*
+        - accept-encoding: gzip,deflate,br
+        - content-type: application/json
+        - content-length: 70
+
+
+       at ..\src\api\client\ApiClient.ts:43
+
+      41 |
+      42 |   async post<T>(url: string, data: unknown): Promise<T> {
+    > 43 |     const response = await this.request.post(this.baseUrl + url, { data, headers: this.buildHeaders() });
+         |                                         ^
+      44 |     await this.check('POST', url, response);
+      45 |     return response.json() as Promise<T>;
+      46 |   }
+        at ApiClient.post (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\api\client\ApiClient.ts:43:41)
+        at AccountController.createUser (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\api\sites\demoqa\controllers\AccountController.ts:30:23)
+        at Object.exports.test._test.test.extend.workerUser.scope (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\fixtures\sites\demoqa.fixtures.ts:37:18)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat14\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat14\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat14\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat14\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data › 3. Open /profile; the books table has exactly the seeded rows 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') })
+    Expected: 2
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      23 |       await test.step('3. Open /profile; the books table has exactly the seeded rows', async () => {
+      24 |         await profilePage.navigate('/profile');
+    > 25 |         await expect(profilePage.bookRows).toHaveCount(seededCollection.size);
+         |                                            ^
+      26 |       });
+      27 |
+      28 |       await test.step('4. Read the titles; bookA and bookB each have exactly 1 row (order not asserted)', async () => {
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:25:44
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:23:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data › 3. Open /profile; the books table has exactly the seeded rows 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') })
+    Expected: 2
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') })
+        12 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      23 |       await test.step('3. Open /profile; the books table has exactly the seeded rows', async () => {
+      24 |         await profilePage.navigate('/profile');
+    > 25 |         await expect(profilePage.bookRows).toHaveCount(seededCollection.size);
+         |                                            ^
+      26 |       });
+      27 |
+      28 |       await test.step('4. Read the titles; bookA and bookB each have exactly 1 row (order not asserted)', async () => {
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:25:44
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:23:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat4\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat4\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat4\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat4\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data › 3. Open /profile; the books table has exactly the seeded rows 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') })
+    Expected: 2
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      23 |       await test.step('3. Open /profile; the books table has exactly the seeded rows', async () => {
+      24 |         await profilePage.navigate('/profile');
+    > 25 |         await expect(profilePage.bookRows).toHaveCount(seededCollection.size);
+         |                                            ^
+      26 |       });
+      27 |
+      28 |       await test.step('4. Read the titles; bookA and bookB each have exactly 1 row (order not asserted)', async () => {
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:25:44
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:23:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat10\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat10\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat10\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat10\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data 
+
+    Test timeout of 90000ms exceeded while setting up "cleanBookshelf".
+
+    Error: apiRequestContext.get: Request context disposed.
+    Call log:
+      - → GET https://demoqa.com/Account/v1/User/96f4ffab-958b-4546-8016-68c688fdd49e
+        - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36
+        - accept: */*
+        - accept-encoding: gzip,deflate,br
+        - Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6InFhX3VzZXJfNS0xNzk2MDU4MDAyMTk0LTB6OGl1IiwicGFzc3dvcmQiOiJBYTEhdGFoMzl4NzYiLCJpYXQiOjE3OTYwNTc5ODh9.pv_KRlFIM-DThmv0w6ew7mVggSwxta5epgcxZpw1vmk
+
+
+       at ..\src\api\client\ApiClient.ts:37
+
+      35 |
+      36 |   async get<T>(url: string, options?: RequestOptions): Promise<T> {
+    > 37 |     const response = await this.request.get(this.baseUrl + url, { ...options, headers: this.buildHeaders() });
+         |                                         ^
+      38 |     await this.check('GET', url, response);
+      39 |     return response.json() as Promise<T>;
+      40 |   }
+        at ApiClient.get (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\api\client\ApiClient.ts:37:41)
+        at AccountController.getUser (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\api\sites\demoqa\controllers\AccountController.ts:40:24)
+        at emptyCollection (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\fixtures\sites\demoqa.fixtures.ts:89:37)
+        at Object.cleanBookshelf (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\fixtures\sites\demoqa.fixtures.ts:95:5)
+
+    Fixture "workerUser" timeout of 90000ms exceeded during teardown.
+
+       at ..\src\fixtures\sites\demoqa.fixtures.ts:30
+
+      28 | };
+      29 |
+    > 30 | export const test = base.extend<DemoqaFixtures, DemoqaWorkerFixtures>({
+         |                          ^
+      31 |   // Created through the API once per worker, deleted when the worker ends (scoped teardown, R12).
+      32 |   workerUser: [
+      33 |     async ({ playwright }, use, workerInfo) => {
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\fixtures\sites\demoqa.fixtures.ts:30:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat12\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat12\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat12\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat12\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  10) [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data 
+
+    Error: apiRequestContext.post: read ECONNRESET
+    Call log:
+      - → POST https://demoqa.com/Account/v1/GenerateToken
+        - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36
+        - accept: */*
+        - accept-encoding: gzip,deflate,br
+        - content-type: application/json
+        - content-length: 70
+
+
+       at ..\src\api\client\ApiClient.ts:43
+
+      41 |
+      42 |   async post<T>(url: string, data: unknown): Promise<T> {
+    > 43 |     const response = await this.request.post(this.baseUrl + url, { data, headers: this.buildHeaders() });
+         |                                         ^
+      44 |     await this.check('POST', url, response);
+      45 |     return response.json() as Promise<T>;
+      46 |   }
+        at ApiClient.post (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\api\client\ApiClient.ts:43:41)
+        at AccountController.createUser (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\api\sites\demoqa\controllers\AccountController.ts:30:23)
+        at Object.exports.test._test.test.extend.workerUser.scope (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\fixtures\sites\demoqa.fixtures.ts:37:18)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat13\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat13\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat13\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat13\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  11) [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data 
+
+    Error: apiRequestContext.post: read ECONNRESET
+    Call log:
+      - → POST https://demoqa.com/Account/v1/GenerateToken
+        - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36
+        - accept: */*
+        - accept-encoding: gzip,deflate,br
+        - content-type: application/json
+        - content-length: 70
+
+
+       at ..\src\api\client\ApiClient.ts:43
+
+      41 |
+      42 |   async post<T>(url: string, data: unknown): Promise<T> {
+    > 43 |     const response = await this.request.post(this.baseUrl + url, { data, headers: this.buildHeaders() });
+         |                                         ^
+      44 |     await this.check('POST', url, response);
+      45 |     return response.json() as Promise<T>;
+      46 |   }
+        at ApiClient.post (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\api\client\ApiClient.ts:43:41)
+        at AccountController.createUser (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\api\sites\demoqa\controllers\AccountController.ts:30:23)
+        at Object.exports.test._test.test.extend.workerUser.scope (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\fixtures\sites\demoqa.fixtures.ts:37:18)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat14\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat14\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat14\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-5f549--from-the-user-s-collection-demoqa-repeat14\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  12) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      18 |   test('baseline: all three strategies resolve to book B', async ({ page }) => {
+      19 |     await page.goto('/books');
+    > 20 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      21 |     await expect(page.locator('tbody tr:nth-child(2) a')).toHaveText(BOOK_B); // CSS by position
+      22 |     await expect(page.getByRole('row').filter({ has: page.getByRole('link') }).nth(1)).toContainText(BOOK_B); // .nth() by row index
+      23 |   });
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:20:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  13) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        14 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      25 |   test('catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book', async ({ page }) => {
+      26 |     await page.goto('/books');
+    > 27 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      28 |     await page.evaluate(() => {
+      29 |       const body = document.querySelector('tbody')!;
+      30 |       body.prepend(body.lastElementChild!); // simulate new sort order / a new book on top
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:27:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  14) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        14 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      39 |   test('id-based CSS breaks on a harmless markup change; role+name does not', async ({ page }) => {
+      40 |     await page.goto('/books');
+    > 41 |     await expect(catalogLink(page)).toHaveCount(1); // wait for the SPA to render the catalog first
+         |                                     ^
+      42 |     await page.evaluate(() => {
+      43 |       const span = document.getElementById('see-book-Learning JavaScript Design Patterns')!;
+      44 |       span.removeAttribute('id'); // dev renames/removes the id, link text and behavior unchanged
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:41:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  15) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input 
+
+    Error: page.goto: net::ERR_CONNECTION_RESET at https://demoqa.com/login
+    Call log:
+      - navigating to "https://demoqa.com/login", waiting until "load"
+
+
+      51 | test.describe('L01 placeholder vs CSS vs .nth()', () => {
+      52 |   test('baseline: all three resolve to the username input', async ({ page }) => {
+    > 53 |     await page.goto('/login');
+         |                ^
+      54 |     await expect(page.getByPlaceholder('UserName')).toHaveCount(1);
+      55 |     await expect(page.locator('#userName')).toHaveCount(1);
+      56 |     await expect(page.locator('input').nth(0)).toHaveAttribute('placeholder', 'UserName');
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:53:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-0132f-solve-to-the-username-input-demoqa\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-0132f-solve-to-the-username-input-demoqa\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-0132f-solve-to-the-username-input-demoqa\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-0132f-solve-to-the-username-input-demoqa\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  16) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) 
+
+    Error: page.evaluate: TypeError: Cannot read properties of null (reading 'setAttribute')
+        at eval (eval at evaluate (:370:30), <anonymous>:1:42)
+        at UtilityScript.evaluate (<anonymous>:372:16)
+        at UtilityScript.<anonymous> (<anonymous>:1:44)
+        at eval (eval at evaluate (:370:30), <anonymous>:1:42)
+        at UtilityScript.evaluate (<anonymous>:372:16)
+        at UtilityScript.<anonymous> (<anonymous>:1:44)
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:82:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-29c79-sible-text-contract-change--demoqa\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-29c79-sible-text-contract-change--demoqa\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-29c79-sible-text-contract-change--demoqa\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-29c79-sible-text-contract-change--demoqa\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  17) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        14 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      18 |   test('baseline: all three strategies resolve to book B', async ({ page }) => {
+      19 |     await page.goto('/books');
+    > 20 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      21 |     await expect(page.locator('tbody tr:nth-child(2) a')).toHaveText(BOOK_B); // CSS by position
+      22 |     await expect(page.getByRole('row').filter({ has: page.getByRole('link') }).nth(1)).toContainText(BOOK_B); // .nth() by row index
+      23 |   });
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:20:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat1\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  18) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        14 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      25 |   test('catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book', async ({ page }) => {
+      26 |     await page.goto('/books');
+    > 27 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      28 |     await page.evaluate(() => {
+      29 |       const body = document.querySelector('tbody')!;
+      30 |       body.prepend(body.lastElementChild!); // simulate new sort order / a new book on top
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:27:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat1\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  19) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        14 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      39 |   test('id-based CSS breaks on a harmless markup change; role+name does not', async ({ page }) => {
+      40 |     await page.goto('/books');
+    > 41 |     await expect(catalogLink(page)).toHaveCount(1); // wait for the SPA to render the catalog first
+         |                                     ^
+      42 |     await page.evaluate(() => {
+      43 |       const span = document.getElementById('see-book-Learning JavaScript Design Patterns')!;
+      44 |       span.removeAttribute('id'); // dev renames/removes the id, link text and behavior unchanged
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:41:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat1\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  20) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input 
+
+    Error: page.goto: net::ERR_CONNECTION_RESET at https://demoqa.com/login
+    Call log:
+      - navigating to "https://demoqa.com/login", waiting until "load"
+
+
+      51 | test.describe('L01 placeholder vs CSS vs .nth()', () => {
+      52 |   test('baseline: all three resolve to the username input', async ({ page }) => {
+    > 53 |     await page.goto('/login');
+         |                ^
+      54 |     await expect(page.getByPlaceholder('UserName')).toHaveCount(1);
+      55 |     await expect(page.locator('#userName')).toHaveCount(1);
+      56 |     await expect(page.locator('input').nth(0)).toHaveAttribute('placeholder', 'UserName');
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:53:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-0132f-solve-to-the-username-input-demoqa-repeat1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-0132f-solve-to-the-username-input-demoqa-repeat1\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-0132f-solve-to-the-username-input-demoqa-repeat1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-0132f-solve-to-the-username-input-demoqa-repeat1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  21) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract 
+
+    Error: page.evaluate: TypeError: Cannot read properties of null (reading 'setAttribute')
+        at eval (eval at evaluate (:370:30), <anonymous>:1:42)
+        at UtilityScript.evaluate (<anonymous>:372:16)
+        at UtilityScript.<anonymous> (<anonymous>:1:44)
+        at eval (eval at evaluate (:370:30), <anonymous>:1:42)
+        at UtilityScript.evaluate (<anonymous>:372:16)
+        at UtilityScript.<anonymous> (<anonymous>:1:44)
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:75:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-117c4-s-the-user-visible-contract-demoqa-repeat1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-117c4-s-the-user-visible-contract-demoqa-repeat1\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-117c4-s-the-user-visible-contract-demoqa-repeat1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-117c4-s-the-user-visible-contract-demoqa-repeat1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  22) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        14 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      18 |   test('baseline: all three strategies resolve to book B', async ({ page }) => {
+      19 |     await page.goto('/books');
+    > 20 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      21 |     await expect(page.locator('tbody tr:nth-child(2) a')).toHaveText(BOOK_B); // CSS by position
+      22 |     await expect(page.getByRole('row').filter({ has: page.getByRole('link') }).nth(1)).toContainText(BOOK_B); // .nth() by row index
+      23 |   });
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:20:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat2\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat2\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat2\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  23) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+
+    Error: page.goto: net::ERR_CONNECTION_RESET at https://demoqa.com/books
+    Call log:
+      - navigating to "https://demoqa.com/books", waiting until "load"
+
+
+      24 |
+      25 |   test('catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book', async ({ page }) => {
+    > 26 |     await page.goto('/books');
+         |                ^
+      27 |     await expect(catalogLink(page)).toHaveCount(1);
+      28 |     await page.evaluate(() => {
+      29 |       const body = document.querySelector('tbody')!;
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:26:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat2\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat2\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat2\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  24) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      39 |   test('id-based CSS breaks on a harmless markup change; role+name does not', async ({ page }) => {
+      40 |     await page.goto('/books');
+    > 41 |     await expect(catalogLink(page)).toHaveCount(1); // wait for the SPA to render the catalog first
+         |                                     ^
+      42 |     await page.evaluate(() => {
+      43 |       const span = document.getElementById('see-book-Learning JavaScript Design Patterns')!;
+      44 |       span.removeAttribute('id'); // dev renames/removes the id, link text and behavior unchanged
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:41:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat2\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat2\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat2\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  25) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) 
+
+    Error: page.evaluate: TypeError: Cannot read properties of null (reading 'setAttribute')
+        at eval (eval at evaluate (:370:30), <anonymous>:1:42)
+        at UtilityScript.evaluate (<anonymous>:372:16)
+        at UtilityScript.<anonymous> (<anonymous>:1:44)
+        at eval (eval at evaluate (:370:30), <anonymous>:1:42)
+        at UtilityScript.evaluate (<anonymous>:372:16)
+        at UtilityScript.<anonymous> (<anonymous>:1:44)
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:82:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-29c79-sible-text-contract-change--demoqa-repeat2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-29c79-sible-text-contract-change--demoqa-repeat2\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-29c79-sible-text-contract-change--demoqa-repeat2\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-29c79-sible-text-contract-change--demoqa-repeat2\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  26) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+
+    Error: page.goto: net::ERR_CONNECTION_RESET at https://demoqa.com/books
+    Call log:
+      - navigating to "https://demoqa.com/books", waiting until "load"
+
+
+      17 |
+      18 |   test('baseline: all three strategies resolve to book B', async ({ page }) => {
+    > 19 |     await page.goto('/books');
+         |                ^
+      20 |     await expect(catalogLink(page)).toHaveCount(1);
+      21 |     await expect(page.locator('tbody tr:nth-child(2) a')).toHaveText(BOOK_B); // CSS by position
+      22 |     await expect(page.getByRole('row').filter({ has: page.getByRole('link') }).nth(1)).toContainText(BOOK_B); // .nth() by row index
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:19:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat3\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat3\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat3\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat3\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  27) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      25 |   test('catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book', async ({ page }) => {
+      26 |     await page.goto('/books');
+    > 27 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      28 |     await page.evaluate(() => {
+      29 |       const body = document.querySelector('tbody')!;
+      30 |       body.prepend(body.lastElementChild!); // simulate new sort order / a new book on top
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:27:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat3\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat3\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat3\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat3\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  28) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      39 |   test('id-based CSS breaks on a harmless markup change; role+name does not', async ({ page }) => {
+      40 |     await page.goto('/books');
+    > 41 |     await expect(catalogLink(page)).toHaveCount(1); // wait for the SPA to render the catalog first
+         |                                     ^
+      42 |     await page.evaluate(() => {
+      43 |       const span = document.getElementById('see-book-Learning JavaScript Design Patterns')!;
+      44 |       span.removeAttribute('id'); // dev renames/removes the id, link text and behavior unchanged
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:41:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat3\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat3\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat3\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat3\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  29) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      18 |   test('baseline: all three strategies resolve to book B', async ({ page }) => {
+      19 |     await page.goto('/books');
+    > 20 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      21 |     await expect(page.locator('tbody tr:nth-child(2) a')).toHaveText(BOOK_B); // CSS by position
+      22 |     await expect(page.getByRole('row').filter({ has: page.getByRole('link') }).nth(1)).toContainText(BOOK_B); // .nth() by row index
+      23 |   });
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:20:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat4\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat4\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat4\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat4\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  30) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      25 |   test('catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book', async ({ page }) => {
+      26 |     await page.goto('/books');
+    > 27 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      28 |     await page.evaluate(() => {
+      29 |       const body = document.querySelector('tbody')!;
+      30 |       body.prepend(body.lastElementChild!); // simulate new sort order / a new book on top
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:27:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat4\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat4\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat4\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat4\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  31) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      39 |   test('id-based CSS breaks on a harmless markup change; role+name does not', async ({ page }) => {
+      40 |     await page.goto('/books');
+    > 41 |     await expect(catalogLink(page)).toHaveCount(1); // wait for the SPA to render the catalog first
+         |                                     ^
+      42 |     await page.evaluate(() => {
+      43 |       const span = document.getElementById('see-book-Learning JavaScript Design Patterns')!;
+      44 |       span.removeAttribute('id'); // dev renames/removes the id, link text and behavior unchanged
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:41:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat4\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat4\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat4\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat4\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  32) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        12 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      18 |   test('baseline: all three strategies resolve to book B', async ({ page }) => {
+      19 |     await page.goto('/books');
+    > 20 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      21 |     await expect(page.locator('tbody tr:nth-child(2) a')).toHaveText(BOOK_B); // CSS by position
+      22 |     await expect(page.getByRole('row').filter({ has: page.getByRole('link') }).nth(1)).toContainText(BOOK_B); // .nth() by row index
+      23 |   });
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:20:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat5\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat5\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat5\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat5\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  33) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        12 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      25 |   test('catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book', async ({ page }) => {
+      26 |     await page.goto('/books');
+    > 27 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      28 |     await page.evaluate(() => {
+      29 |       const body = document.querySelector('tbody')!;
+      30 |       body.prepend(body.lastElementChild!); // simulate new sort order / a new book on top
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:27:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat5\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat5\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat5\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat5\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  34) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        12 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      39 |   test('id-based CSS breaks on a harmless markup change; role+name does not', async ({ page }) => {
+      40 |     await page.goto('/books');
+    > 41 |     await expect(catalogLink(page)).toHaveCount(1); // wait for the SPA to render the catalog first
+         |                                     ^
+      42 |     await page.evaluate(() => {
+      43 |       const span = document.getElementById('see-book-Learning JavaScript Design Patterns')!;
+      44 |       span.removeAttribute('id'); // dev renames/removes the id, link text and behavior unchanged
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:41:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat5\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat5\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat5\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat5\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  35) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      18 |   test('baseline: all three strategies resolve to book B', async ({ page }) => {
+      19 |     await page.goto('/books');
+    > 20 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      21 |     await expect(page.locator('tbody tr:nth-child(2) a')).toHaveText(BOOK_B); // CSS by position
+      22 |     await expect(page.getByRole('row').filter({ has: page.getByRole('link') }).nth(1)).toContainText(BOOK_B); // .nth() by row index
+      23 |   });
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:20:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat6\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat6\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat6\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat6\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  36) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        12 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      25 |   test('catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book', async ({ page }) => {
+      26 |     await page.goto('/books');
+    > 27 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      28 |     await page.evaluate(() => {
+      29 |       const body = document.querySelector('tbody')!;
+      30 |       body.prepend(body.lastElementChild!); // simulate new sort order / a new book on top
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:27:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat6\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat6\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat6\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat6\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  37) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      39 |   test('id-based CSS breaks on a harmless markup change; role+name does not', async ({ page }) => {
+      40 |     await page.goto('/books');
+    > 41 |     await expect(catalogLink(page)).toHaveCount(1); // wait for the SPA to render the catalog first
+         |                                     ^
+      42 |     await page.evaluate(() => {
+      43 |       const span = document.getElementById('see-book-Learning JavaScript Design Patterns')!;
+      44 |       span.removeAttribute('id'); // dev renames/removes the id, link text and behavior unchanged
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:41:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat6\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat6\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat6\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat6\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  38) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      18 |   test('baseline: all three strategies resolve to book B', async ({ page }) => {
+      19 |     await page.goto('/books');
+    > 20 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      21 |     await expect(page.locator('tbody tr:nth-child(2) a')).toHaveText(BOOK_B); // CSS by position
+      22 |     await expect(page.getByRole('row').filter({ has: page.getByRole('link') }).nth(1)).toContainText(BOOK_B); // .nth() by row index
+      23 |   });
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:20:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat7\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat7\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat7\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat7\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  39) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      25 |   test('catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book', async ({ page }) => {
+      26 |     await page.goto('/books');
+    > 27 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      28 |     await page.evaluate(() => {
+      29 |       const body = document.querySelector('tbody')!;
+      30 |       body.prepend(body.lastElementChild!); // simulate new sort order / a new book on top
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:27:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat7\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat7\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat7\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat7\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  40) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        12 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      39 |   test('id-based CSS breaks on a harmless markup change; role+name does not', async ({ page }) => {
+      40 |     await page.goto('/books');
+    > 41 |     await expect(catalogLink(page)).toHaveCount(1); // wait for the SPA to render the catalog first
+         |                                     ^
+      42 |     await page.evaluate(() => {
+      43 |       const span = document.getElementById('see-book-Learning JavaScript Design Patterns')!;
+      44 |       span.removeAttribute('id'); // dev renames/removes the id, link text and behavior unchanged
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:41:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat7\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat7\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat7\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat7\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  41) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        12 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      18 |   test('baseline: all three strategies resolve to book B', async ({ page }) => {
+      19 |     await page.goto('/books');
+    > 20 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      21 |     await expect(page.locator('tbody tr:nth-child(2) a')).toHaveText(BOOK_B); // CSS by position
+      22 |     await expect(page.getByRole('row').filter({ has: page.getByRole('link') }).nth(1)).toContainText(BOOK_B); // .nth() by row index
+      23 |   });
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:20:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat8\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat8\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat8\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat8\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  42) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      25 |   test('catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book', async ({ page }) => {
+      26 |     await page.goto('/books');
+    > 27 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      28 |     await page.evaluate(() => {
+      29 |       const body = document.querySelector('tbody')!;
+      30 |       body.prepend(body.lastElementChild!); // simulate new sort order / a new book on top
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:27:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat8\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat8\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat8\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat8\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  43) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      39 |   test('id-based CSS breaks on a harmless markup change; role+name does not', async ({ page }) => {
+      40 |     await page.goto('/books');
+    > 41 |     await expect(catalogLink(page)).toHaveCount(1); // wait for the SPA to render the catalog first
+         |                                     ^
+      42 |     await page.evaluate(() => {
+      43 |       const span = document.getElementById('see-book-Learning JavaScript Design Patterns')!;
+      44 |       span.removeAttribute('id'); // dev renames/removes the id, link text and behavior unchanged
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:41:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat8\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat8\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat8\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat8\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  44) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      18 |   test('baseline: all three strategies resolve to book B', async ({ page }) => {
+      19 |     await page.goto('/books');
+    > 20 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      21 |     await expect(page.locator('tbody tr:nth-child(2) a')).toHaveText(BOOK_B); // CSS by position
+      22 |     await expect(page.getByRole('row').filter({ has: page.getByRole('link') }).nth(1)).toContainText(BOOK_B); // .nth() by row index
+      23 |   });
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:20:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat9\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat9\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat9\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-d8f0c-trategies-resolve-to-book-B-demoqa-repeat9\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  45) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      25 |   test('catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book', async ({ page }) => {
+      26 |     await page.goto('/books');
+    > 27 |     await expect(catalogLink(page)).toHaveCount(1);
+         |                                     ^
+      28 |     await page.evaluate(() => {
+      29 |       const body = document.querySelector('tbody')!;
+      30 |       body.prepend(body.lastElementChild!); // simulate new sort order / a new book on top
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:27:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat9\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat9\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat9\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-eb367--and-nth-hit-the-wrong-book-demoqa-repeat9\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  46) [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true }) with timeout 5000ms
+      - waiting for getByRole('row').filter({ has: getByRole('link') }).getByRole('link', { name: 'Learning JavaScript Design Patterns', exact: true })
+        13 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      39 |   test('id-based CSS breaks on a harmless markup change; role+name does not', async ({ page }) => {
+      40 |     await page.goto('/books');
+    > 41 |     await expect(catalogLink(page)).toHaveCount(1); // wait for the SPA to render the catalog first
+         |                                     ^
+      42 |     await page.evaluate(() => {
+      43 |       const span = document.getElementById('see-book-Learning JavaScript Design Patterns')!;
+      44 |       span.removeAttribute('id'); // dev renames/removes the id, link text and behavior unchanged
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:41:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat9\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat9\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat9\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-a1ff2-p-change-role-name-does-not-demoqa-repeat9\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  46 failed
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC08-delete-book-from-collection.spec.ts:5:7 › Books › TC08: Delete a specific book from the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:52:7 › L01 placeholder vs CSS vs .nth() › baseline: all three resolve to the username input 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:73:7 › L01 placeholder vs CSS vs .nth() › id renamed (CSS #userName breaks); placeholder is the user-visible contract 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:80:7 › L01 placeholder vs CSS vs .nth() › placeholder reworded: the placeholder locator fails LOUDLY (visible-text contract change) 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:18:7 › L11 link by role+name vs CSS vs .nth() › baseline: all three strategies resolve to book B 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:25:7 › L11 link by role+name vs CSS vs .nth() › catalog reordered/new book inserted: role+name still right, CSS and nth() hit the wrong book 
+    [demoqa] › test\ui\regression\sites\demoqa\locator-demo\locator-failure-demo.spec.ts:39:7 › L11 link by role+name vs CSS vs .nth() › id-based CSS breaks on a harmless markup change; role+name does not 
+  89 passed (7.9m)

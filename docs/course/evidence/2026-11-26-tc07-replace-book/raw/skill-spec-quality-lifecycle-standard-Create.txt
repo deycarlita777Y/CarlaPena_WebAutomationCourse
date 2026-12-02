@@ -1,0 +1,19 @@
+[spec-quality-lifecycle-standard] Create-mode checklist applied to the EXISTING TC07 spec (run 2, 2026-11-29; audit, not a scaffold)
+File: test/ui/regression/sites/demoqa/books/TC07-replace-book-in-collection.spec.ts   (manual rule-by-rule scan; grep for page./expect/waits)
+
+R1  PRECONDITION_ASSERTED        pass  step 1 asserts the login form before acting; step 4 asserts the seeded collection (1 row = bookA) before the delete
+R2  POSTCONDITION_GUARANTEED     pass* createdBook (depends on cleanBookshelf) empties the collection before and after, verified by read-back.
+                                       *Ambiguity: the rule literally asks for a clean<Resource> fixture PARAMETER; TC07 gets it transitively (TC02 injects it with `void cleanBookshelf`,
+                                       TC08 does not). Not changed: the guarantee is active and the rule's purpose is met. Reported in skill feedback.
+R3  NO_HARDCODED_WAITS           delegated -> ui-locator-wait R13: grep waitForTimeout|setTimeout|sleep in test/ui/regression/sites/demoqa, src/ui, src/fixtures: none
+R4  WEB_FIRST_ASSERTIONS         pass  toHaveURL(predicate) (new), toHaveText, toBeVisible, toHaveCount, toBeHidden; expect(message).toBe(...) on the alert text (a string, no web-first matcher exists)
+R5  RESILIENT_LOCATORS           delegated -> ui-locator-wait (see its raw file)
+R6  STEP_ASSERTS_RESULT          pass  all 11 steps contain an expect
+R7  TEST_IS_INDEPENDENT          pass  no module-level state, no beforeAll, one test
+R8  NO_CONDITIONAL_IN_TEST_BODY  pass  no if/for/while/switch/try in the body (the guard throw lives in otherBook() in books.data.ts)
+R9  NAVIGATE_THEN_ASSERT         pass  navigate/login/click are each followed by an assertion (steps 1,2,3,8,9,11); step 9 now asserts the URL and the title
+R10 ASSERTION_SPECIFICITY        pass  exact values: username, counts 1/0, titles, alert texts, URL query = ISBN of bookB (API discovery)
+R11 TEARDOWN_VERIFIED            pass  cleanBookshelf before and after with read-back and retry (demoqa.fixtures.ts, emptyCollection)
+R12 SHARED_ACCOUNT_ISOLATION     pass  per-worker account (workerUser), fullyParallel project; no shared account
+
+0 violations. Change made by this run in the spec: step 9 URL assertion + annotations (see run2-automate.md).

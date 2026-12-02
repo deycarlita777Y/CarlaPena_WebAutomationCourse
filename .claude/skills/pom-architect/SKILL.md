@@ -31,6 +31,8 @@ Fix:   <one sentence> | AUTO-APPLIED
 
 Use `AUTO-APPLIED` in the `Fix` line when the fix was applied; otherwise describe the manual fix.
 
+Final summary line (always): `[pom-architect] ✅ All rules satisfied.` or `X violations — Y auto-applied — Z manual: <list>`.
+
 ## Rules
 
 ### 1. All Page Objects extend BasePage

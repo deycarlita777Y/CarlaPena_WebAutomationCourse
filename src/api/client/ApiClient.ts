@@ -45,6 +45,12 @@ export class ApiClient {
     return response.json() as Promise<T>;
   }
 
+  /** POST that never throws on status or body: returns both, for existence/teardown checks. */
+  async postRaw(url: string, data: unknown): Promise<{ status: number; body: string }> {
+    const response = await this.request.post(this.baseUrl + url, { data, headers: this.buildHeaders() });
+    return { status: response.status(), body: await response.text().catch(() => '') };
+  }
+
   async delete(url: string, options?: RequestOptions): Promise<void> {
     const response = await this.request.delete(this.baseUrl + url, { ...options, headers: this.buildHeaders() });
     await this.check('DELETE', url, response);

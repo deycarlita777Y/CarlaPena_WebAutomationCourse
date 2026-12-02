@@ -1,0 +1,15 @@
+[spec-data-standard] M4 + M5 — TC07, run 2, 2026-11-29
+M4 R13 EXPECTED_VALUE_FROM_CONTROLLED_SOURCE
+  username             <- workerUser.username (created fixture)          pass
+  bookA title / row    <- createdBook.title (created fixture)            pass
+  bookB title / ISBN   <- BookController.getAll() via otherBook()        pass (ISBN assertion ADDED in this run: URL query search = bookBIsbn)
+  alert texts / size   <- @data/sites/demoqa/books.data (dataset)        pass
+  Before this run: step 9 asserted only the title (R13 open item). After: closed.
+M5 ROBUSTNESS VERIFICATION
+Scope:     TC07   Project: demoqa (Chromium engine)
+Parallel:  workers=4 repeat=5 -> 5/5 passed · 0 flaky (retries 0)        raw/run-stability.txt (1.4 m)
+Env local: 1/1 passed (final)  ; regression of the site's specs 3/3 passed raw/run-final.txt, raw/run-regression.txt
+Orphans:   not queryable: demoqa has no list-users endpoint; the created user is deleted by the workerUser teardown (API 2xx enforced by ApiClient). See raw/teardown-proof.txt.
+Failures by cause: collision 0 · session 0 · missing-data 0 · order 0 · other 0
+Only one environment exists (local) -> M3 Environment Readiness Map (see raw/skill-spec-data-standard-M0-M3.txt) is the environment evidence.
+Verdict:   ✅ HERMETIC (within the limits above)  /  DETERMINISTIC: 1 + 5 + 1 + 1 + 1 passes, 0 failures, retries 0

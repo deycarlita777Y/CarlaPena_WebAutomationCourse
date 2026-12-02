@@ -29,9 +29,9 @@ export function seededTitles(books: readonly { title: string }[]): [string, stri
   return [first, second];
 }
 
-/** Title of the first catalog book that is not `excludedTitle` (TC07 Book B). Throws when none exists. */
-export function otherBookTitle(catalog: readonly { title: string }[], excludedTitle: string): string {
+/** First catalog book whose title is not `excludedTitle` (TC07 Book B: title and isbn). Throws when none exists. */
+export function otherBook<T extends { title: string }>(catalog: readonly T[], excludedTitle: string): T {
   const other = catalog.find((book) => book.title !== excludedTitle);
   if (!other) throw new Error(`The catalog has no book other than "${excludedTitle}"`);
-  return other.title;
+  return other;
 }

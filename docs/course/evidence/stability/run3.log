@@ -1,0 +1,112 @@
+
+Running 20 tests using 8 workers
+
+  ok  7 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (45.1s)
+  ok  4 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (49.0s)
+  ok  3 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (50.8s)
+  ok  1 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (48.1s)
+  ok  6 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (50.6s)
+  ok  2 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (56.4s)
+  ok  5 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (55.2s)
+  ok  8 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (57.8s)
+  ok 12 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (53.3s)
+  ok 11 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (52.4s)
+  ok 14 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (55.0s)
+  ok  9 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (59.7s)
+  ok 13 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (1.0m)
+  x  17 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (422ms)
+  x  18 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (2ms)
+  x  19 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (0ms)
+  ok 16 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (57.8s)
+  x  20 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (0ms)
+  ok 15 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (1.1m)
+  x  10 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (1.7m)
+
+
+  1) [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data › 10. Click "Add To Your Collection"; the alert is "Book added to your collection." 
+
+    Test timeout of 90000ms exceeded.
+
+    Error: dialog.accept: Target page, context or browser has been closed
+
+       at ..\src\ui\pages\sites\demoqa\BookDetailPage.ts:31
+
+      29 |     const dialog = await dialogPromise;
+      30 |     const message = dialog.message();
+    > 31 |     await dialog.accept();
+         |                  ^
+      32 |     return message;
+      33 |   }
+      34 | }
+        at BookDetailPage.addToCollection (C:\Users\carla.pena\mywebautomation-project\web-automationcourse\src\ui\pages\sites\demoqa\BookDetailPage.ts:31:18)
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:78:25
+        at C:\Users\carla.pena\mywebautomation-project\web-automationcourse\test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:77:7
+
+    Error Context: test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat11\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat11\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat11\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+
+    Error: browserContext.newPage: Target crashed 
+
+    Error Context: test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat16\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat16\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat16\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+
+    Error: browserType.launch: Target page, context or browser has been closed
+    Browser logs:
+
+    <launching> C:\Users\carla.pena\AppData\Local\ms-playwright\chromium_headless_shell-1248\chrome-headless-shell-win64\chrome-headless-shell.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\Users\CARLA~1.PEN\AppData\Local\Temp\playwright_chromiumdev_profile-oW0yFe --remote-debugging-pipe --no-startup-window
+    <launched> pid=12620
+    Call log:
+      - <launching> C:\Users\carla.pena\AppData\Local\ms-playwright\chromium_headless_shell-1248\chrome-headless-shell-win64\chrome-headless-shell.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\Users\CARLA~1.PEN\AppData\Local\Temp\playwright_chromiumdev_profile-oW0yFe --remote-debugging-pipe --no-startup-window
+      - <launched> pid=12620
+      - [pid=12620] <gracefully close start>
+      - [pid=12620] <kill>
+      - [pid=12620] <will force kill>
+      - [pid=12620] <process did exit: exitCode=3221225794, signal=null>
+      - [pid=12620] starting temporary directories cleanup
+      - [pid=12620] finished temporary directories cleanup
+      - [pid=12620] <gracefully close end>
+
+
+    Error Context: test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat17\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat17\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-regression-sites-demoqa-2e1dc-ok-in-the-user-s-collection-demoqa-repeat17\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+  5) [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+  5 failed
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+    [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data 
+  15 passed (3.1m)

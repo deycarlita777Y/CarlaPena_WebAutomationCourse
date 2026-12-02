@@ -1,0 +1,21 @@
+[ui-locator-wait-standard] run 2, 2026-11-29 — M0 read-only assessment, live observation (raw/locator-observation.txt), M6 evidence = stability run
+Locators in scope: 14 existing, 0 new, 0 changed (see run2-automate.md section 3). Gate L: user confirmed all existing getters.
+
+R1  LOCATOR_HIERARCHY          pass  11 of 14 role/placeholder/title/text based; 3 CSS ids justified (L04, L12, L13)
+R2  JUSTIFIED_CSS_XPATH        pass  each CSS getter carries a "// locator:" reason (ProfilePage.ts:6, BookDetailPage.ts:6 and :13)
+R3  NO_FRAGILE_SELECTORS       pass  no class chains, no XPath
+R4  NO_INVENTED_ATTRIBUTES     pass  ids observed: #title-wrapper 1 match, #userName-value 1 inside it (8 on the page) — observed 2026-11-29; #userName-value on /profile not observable (behind login)
+R5  NO_POSITIONAL              pass  no .first()/.nth() in TC07's path (BookStorePage.firstBookLink uses .first() with a justification comment; not used by TC07)
+R6  SCOPE_AND_FILTER           pass  row filter by hasText inside the role-based row set; link inside bookList
+R7/R8 (ambiguity, strict mode) pass bookLinkByTitle exact: 1 match observed; strict mode would fail clearly otherwise
+R9-R12 action semantics        pass  fill on inputs, click on buttons/links; no force, no evaluate
+R13 NO_FIXED_WAITS             pass  grep waitForTimeout|setTimeout|sleep: none
+R14 WAIT_FOR_TERMINAL_STATE    pass  login: waitForURL('**/profile') then toHaveURL; alerts: waitForEvent('dialog') registered before the click; new step 9: toHaveURL(predicate) auto-retries
+R15 NO_REDUNDANT_WAITS         pass
+R16 NO_SOFT_ASSERT_AS_SYNC     pass
+R17-R20 bounded polling        n/a   no polling; failure states are timeouts of waitForEvent / expect (no alert, wrong text, dialog still shown)
+Observation (not a violation): the comment in BookDetailPage.ts said the id repeats 9 times; observed 8 -> comment corrected.
+Duplicates reported, not refactored: ProfilePage.bookRows == BookStorePage.bookList (same expression); BookStoreLoginPage.loginButton == BookStorePage.loginLink.
+
+M6 verification (interactions stable): spec x5, 4 workers, retries 0 -> 5/5 passed (raw/run-stability.txt); final 1/1; regression 3/3.
+Limit: behind-login locators (L04-L09, L14) validated only by execution, not by DOM observation.

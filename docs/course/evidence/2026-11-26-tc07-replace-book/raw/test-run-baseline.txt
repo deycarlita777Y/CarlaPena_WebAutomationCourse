@@ -1,0 +1,8 @@
+$ npx playwright test TC07 --project=demoqa --workers=1 --retries=0 --reporter=list
+Date: 2026-11-28 · Playwright 1.64.1 · Node v24.20.0 · working copy of TC07 spec unchanged
+
+Running 1 test using 1 worker
+
+  ok 1 [demoqa] › test\ui\regression\sites\demoqa\books\TC07-replace-book-in-collection.spec.ts:5:7 › Books › TC07: Replace a book in the user's collection @mutates-data (27.1s)
+
+  1 passed (36.9s)

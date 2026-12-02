@@ -36,6 +36,22 @@ export class AccountController {
     return this.client.delete(AccountEndpoints.user(userId));
   }
 
+  /**
+   * True while the credentials still log in. demoqa answers a login for a deleted user with 200 and an
+   * empty body, so existence is decided by the presence of a userId, not by the status code.
+   */
+  async userExists(username: string, password: string): Promise<{ exists: boolean; status: number }> {
+    const payload: LoginPayload = { userName: username, password };
+    const { status, body } = await this.client.postRaw(AccountEndpoints.login, payload);
+    let exists = false;
+    try {
+      exists = Boolean((JSON.parse(body) as Partial<LoginResponse>).userId);
+    } catch {
+      exists = false; // empty / non-JSON body: no account behind these credentials
+    }
+    return { exists, status };
+  }
+
   getUser(userId: string): Promise<UserAccount> {
     return this.client.get<UserAccount>(AccountEndpoints.user(userId));
   }
